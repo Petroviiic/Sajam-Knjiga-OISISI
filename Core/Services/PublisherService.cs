@@ -136,7 +136,7 @@ namespace Core.Services
             Author? author = authorDAO.GetById(authorId);
             if (author == null) return false;
 
-            // Validacija - minimum 5 godina iskustva
+            // Validacija je da treba minimum 5 godina iskustva
             if (author.YearsOfExperience < 5)
                 throw new Exception(
                     $"Autor '{author.FirstName} {author.LastName}' nema dovoljno iskustva. " +
