@@ -15,7 +15,7 @@ namespace WpfClient.DTO
         {
             Id = publisher.Id;
             Code = publisher.Code;
-            Name = publisher.Name;
+            Name = publisher.Name; 
             ChiefEditorId = publisher.ChiefEditorId;
             AuthorIds = string.Join(",", publisher.AuthorIds);
             PublishedBookIds = string.Join(",", publisher.PublishedBookIds);
