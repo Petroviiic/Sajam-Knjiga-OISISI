@@ -1,0 +1,97 @@
+﻿<Window x:Class="WpfClient.Views.Visitors.AuthorsForVisitor"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:loc="clr-namespace:WpfClient.Localization"
+        mc:Ignorable="d"
+        Title="{loc:Loc AuthorsForVisitor_Title}"
+        Width="850"
+        Height="520"
+        WindowStartupLocation="CenterOwner">
+
+    <DockPanel Background="{StaticResource PaperBrush}">
+
+        <!-- Naslov -->
+        <Border DockPanel.Dock="Top"
+                Background="{StaticResource ParchmentBrush}"
+                Padding="14">
+
+            <StackPanel Orientation="Horizontal">
+
+                <TextBlock Text="✒"
+                           FontSize="20"
+                           Margin="0,0,8,0"/>
+
+                <TextBlock Text="{loc:Loc AuthorsForVisitor_Header}"
+                           FontSize="18"
+                           FontWeight="SemiBold"/>
+
+            </StackPanel>
+
+        </Border>
+
+        <!-- Toolbar -->
+        <Border DockPanel.Dock="Top"
+                Background="{StaticResource ParchmentBrush}"
+                Padding="10">
+
+            <StackPanel Orientation="Horizontal">
+
+                <TextBlock Text="{loc:Loc Common_Search_Label}"
+                           VerticalAlignment="Center"
+                           Margin="0,0,8,0"/>
+
+                <TextBox x:Name="SearchBox"
+                         Width="260"/>
+
+                <Button Width="38"
+                        Height="34"
+                        Margin="8,0,0,0"
+                        Padding="4"
+                        ToolTip="{loc:Loc Common_Search_Tooltip}"
+                        Click="SearchButton_Click">
+
+                    <Image Source="/Resources/search.png"
+                           Width="18"/>
+
+                </Button>
+
+            </StackPanel>
+
+        </Border>
+
+        <!-- Tabela -->
+
+        <Grid Margin="10">
+
+            <DataGrid x:Name="AuthorsGrid"
+                      AutoGenerateColumns="False"
+                      IsReadOnly="True"
+                      CanUserAddRows="False"
+                      SelectionMode="Single"
+                      ColumnHeaderStyle="{StaticResource SortableDataGridColumnHeaderStyle}">
+
+                <DataGrid.Columns>
+
+                    <DataGridTextColumn Header="{loc:Loc Common_Col_FirstName}"
+                                        Binding="{Binding FirstName}"
+                                        Width="*"/>
+
+                    <DataGridTextColumn Header="{loc:Loc Common_Col_LastName}"
+                                        Binding="{Binding LastName}"
+                                        Width="*"/>
+
+                    <DataGridTextColumn Header="{loc:Loc Common_Col_Email}"
+                                        Binding="{Binding Email}"
+                                        Width="2*"/>
+
+                </DataGrid.Columns>
+
+            </DataGrid>
+
+        </Grid>
+
+    </DockPanel>
+
+</Window>

@@ -1,0 +1,96 @@
+﻿<Window x:Class="WpfClient.Views.Books.SelectSecondBookWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:loc="clr-namespace:WpfClient.Localization"
+        xmlns:local="clr-namespace:WpfClient.Views.Books"
+        mc:Ignorable="d"
+        Title="{loc:Loc SelectSecondBook_Title}"
+        Width="850"
+        Height="520"
+        WindowStartupLocation="CenterOwner">
+
+    <DockPanel Background="{StaticResource PaperBrush}">
+
+        <Border DockPanel.Dock="Top"
+                Background="{StaticResource ParchmentBrush}"
+                Padding="14">
+
+            <StackPanel Orientation="Horizontal">
+                <TextBlock Text="📚"
+                           FontSize="20"
+                           Margin="0,0,8,0"
+                           FontFamily="Segoe UI Emoji"/>
+
+                <TextBlock Text="{loc:Loc SelectSecondBook_Header}"
+                           FontSize="18"
+                           FontWeight="SemiBold"/>
+            </StackPanel>
+
+        </Border>
+
+        <Grid Margin="10">
+
+            <Grid.RowDefinitions>
+                <RowDefinition Height="Auto"/>
+                <RowDefinition Height="*"/>
+                <RowDefinition Height="Auto"/>
+            </Grid.RowDefinitions>
+
+            <TextBlock Grid.Row="0"
+                       Text="{loc:Loc SelectSecondBook_Description}"
+                       Margin="0,0,0,10"
+                       Foreground="{StaticResource SecondaryTextBrush}"/>
+
+            <DataGrid Grid.Row="1"
+                      x:Name="BooksGrid"
+                      AutoGenerateColumns="False"
+                      IsReadOnly="True"
+                      SelectionMode="Single"
+                      Margin="0,0,0,12"
+                      ColumnHeaderStyle="{StaticResource SortableDataGridColumnHeaderStyle}">
+
+                <DataGrid.Columns>
+
+                    <DataGridTextColumn Header="{loc:Loc Books_ISBN}"
+                                        Binding="{Binding ISBN}"
+                                        Width="*"/>
+
+                    <DataGridTextColumn Header="{loc:Loc Books_Title}"
+                                        Binding="{Binding Title}"
+                                        Width="2*"/>
+
+                    <DataGridTextColumn Header="{loc:Loc Books_Year}"
+                                        Binding="{Binding YearPublished}"
+                                        Width="*"/>
+
+                    <DataGridTextColumn Header="{loc:Loc Books_Genre}"
+                                        Binding="{Binding Genre}"
+                                        Width="*"/>
+
+                </DataGrid.Columns>
+
+            </DataGrid>
+
+            <StackPanel Grid.Row="2"
+                        Orientation="Horizontal"
+                        HorizontalAlignment="Right">
+
+                <Button Content="{loc:Loc Common_Cancel}"
+                        Width="110"
+                        Margin="0,0,8,0"
+                        Click="Cancel_Click"/>
+
+                <Button Content="{loc:Loc Common_Confirm}"
+                        Width="110"
+                        Style="{StaticResource ConfirmButtonStyle}"
+                        Click="Confirm_Click"/>
+
+            </StackPanel>
+
+        </Grid>
+
+    </DockPanel>
+
+</Window>

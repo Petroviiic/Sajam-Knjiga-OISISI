@@ -1,0 +1,156 @@
+<Window x:Class="WpfClient.Views.Books.UpdateBook"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:loc="clr-namespace:WpfClient.Localization"
+        xmlns:local="clr-namespace:WpfClient.Views.Books"
+        mc:Ignorable="d"
+        WindowStartupLocation="CenterOwner"
+        Title="{loc:Loc UpdateBook_Title}"
+        Height="430"
+        Width="560"
+        Background="{StaticResource PaperBrush}">
+
+    <Grid Margin="10">
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="12"/>
+            <RowDefinition Height="Auto"/>
+        </Grid.RowDefinitions>
+
+        <Grid.ColumnDefinitions>
+            <ColumnDefinition Width="160"/>
+            <ColumnDefinition Width="*"/>
+        </Grid.ColumnDefinitions>
+
+        <TextBlock Grid.Row="0" Grid.Column="0"
+                   VerticalAlignment="Center"
+                   Margin="0,5"
+                   FontWeight="SemiBold"
+                   Foreground="{StaticResource PurpleBrush}"
+                   Text="{loc:Loc Books_ISBN_Required}"/>
+
+        <TextBlock Grid.Row="1" Grid.Column="0"
+                   VerticalAlignment="Center"
+                   Margin="0,5"
+                   FontWeight="SemiBold"
+                   Foreground="{StaticResource PurpleBrush}"
+                   Text="{loc:Loc Books_Title_Required}"/>
+
+        <TextBlock Grid.Row="2" Grid.Column="0"
+                   VerticalAlignment="Center"
+                   Margin="0,5"
+                   FontWeight="SemiBold"
+                   Foreground="{StaticResource PurpleBrush}"
+                   Text="{loc:Loc Books_Genre_Required}"/>
+
+        <TextBlock Grid.Row="3" Grid.Column="0"
+                   VerticalAlignment="Center"
+                   Margin="0,5"
+                   FontWeight="SemiBold"
+                   Foreground="{StaticResource PurpleBrush}"
+                   Text="{loc:Loc Books_Year_Required}"/>
+
+        <TextBlock Grid.Row="4" Grid.Column="0"
+                   VerticalAlignment="Center"
+                   Margin="0,5"
+                   FontWeight="SemiBold"
+                   Foreground="{StaticResource PurpleBrush}"
+                   Text="{loc:Loc Books_Price_Required}"/>
+
+        <TextBlock Grid.Row="5" Grid.Column="0"
+                   VerticalAlignment="Center"
+                   Margin="0,5"
+                   FontWeight="SemiBold"
+                   Foreground="{StaticResource PurpleBrush}"
+                   Text="{loc:Loc Books_PageNumber_Required}"/>
+
+        <TextBlock Grid.Row="6" Grid.Column="0"
+                   VerticalAlignment="Center"
+                   Margin="0,5"
+                   FontWeight="SemiBold"
+                   Foreground="{StaticResource PurpleBrush}"
+                   Text="{loc:Loc Books_Publisher_Required}"/>
+
+        <TextBlock Grid.Row="7" Grid.Column="0"
+                   VerticalAlignment="Center"
+                   Margin="0,5"
+                   FontWeight="SemiBold"
+                   Foreground="{StaticResource PurpleBrush}"
+                   Text="{loc:Loc Books_Authors_Required}"/>
+
+        <TextBox Grid.Row="0" Grid.Column="1" Margin="0,5" x:Name="ISBNTextBox"/>
+        <TextBox Grid.Row="1" Grid.Column="1" Margin="0,5" x:Name="TitleTextBox"/>
+        <TextBox Grid.Row="2" Grid.Column="1" Margin="0,5" x:Name="GenreTextBox"/>
+        <TextBox Grid.Row="3" Grid.Column="1" Margin="0,5" x:Name="YearPublishedTextBox"/>
+        <TextBox Grid.Row="4" Grid.Column="1" Margin="0,5" x:Name="PriceTextBox"/>
+        <TextBox Grid.Row="5" Grid.Column="1" Margin="0,5" x:Name="PageNumberTextBox"/>
+
+        <ComboBox Grid.Row="6" Grid.Column="1" Margin="0,5"
+                  x:Name="PublisherBox"
+                  DisplayMemberPath="Name"/>
+
+        <Grid Grid.Row="7" Grid.Column="1" Margin="0,5">
+            <Grid.ColumnDefinitions>
+                <ColumnDefinition Width="*"/>
+                <ColumnDefinition Width="38"/>
+                <ColumnDefinition Width="38"/>
+            </Grid.ColumnDefinitions>
+
+            <TextBox x:Name="AuthorTextBox"
+                     Grid.Column="0"
+                     IsReadOnly="True"
+                     VerticalContentAlignment="Center"/>
+
+            <Button x:Name="AddAuthorButton"
+                    Grid.Column="1"
+                    Margin="6,0,0,0"
+                    Width="34"
+                    Height="30"
+                    Padding="4"
+                    Content="+"
+                    ToolTip="{loc:Loc UpdateBook_AddAuthorTooltip}"
+                    Click="AddAuthorClick"
+                    Style="{StaticResource AddButtonStyle}"/>
+
+            <Button x:Name="RemoveAuthorButton"
+                    Grid.Column="2"
+                    Margin="6,0,0,0"
+                    Width="34"
+                    Height="30"
+                    Padding="4"
+                    Content="-"
+                    ToolTip="{loc:Loc UpdateBook_RemoveAuthorTooltip}"
+                    Click="RemoveAuthorClick"
+                    Style="{StaticResource DeleteButtonStyle}"/>
+        </Grid>
+
+        <StackPanel Grid.Column="1"
+                    Grid.Row="9"
+                    Orientation="Horizontal"
+                    HorizontalAlignment="Right"
+                    Margin="0,10,0,0">
+
+            <Button Content="{loc:Loc Common_Cancel}"
+                    Width="90"
+                    Margin="5"
+                    Click="CancelClick"
+                    x:Name="CancelButton"/>
+
+            <Button Content="{loc:Loc Common_Confirm}"
+                    Width="90"
+                    Margin="5"
+                    Click="ConfirmClick"
+                    x:Name="ConfirmButton"
+                    Style="{StaticResource ConfirmButtonStyle}"/>
+        </StackPanel>
+    </Grid>
+</Window>
