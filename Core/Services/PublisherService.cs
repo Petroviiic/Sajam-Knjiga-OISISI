@@ -118,7 +118,7 @@ namespace Core.Services
                 return new List<Author>();
 
             HashSet<int> authorIds = getPublisherAuthorIds(publisher);
-
+             
             return authorIds
                 .Select(id => authorDAO.GetById(id))
                 .Where(a => a != null)
