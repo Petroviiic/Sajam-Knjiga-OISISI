@@ -50,7 +50,7 @@ namespace Core.Services
         // ================= READ =================
         public List<Wishlist> GetAll()
         {
-            return wishlistDAO.GetAll();
+            return wishlistDAO.GetAll(); 
         }
 
         // 8.15 - lista zelja jednog posetioca
