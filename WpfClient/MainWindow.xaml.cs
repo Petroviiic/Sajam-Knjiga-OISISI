@@ -14,7 +14,6 @@ using WpfClient.Views.Authors;
 using WpfClient.Views.Books;
 using WpfClient.Views.Publishers;
 using WpfClient.Views.Visitors;
-using WpfClient.Localization;
 
 namespace WpfClient
 {

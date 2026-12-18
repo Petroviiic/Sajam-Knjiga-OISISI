@@ -19,7 +19,7 @@ namespace WpfClient.Resources {
     // class via a tool like ResGen or Visual Studio.
     // To add or remove a member, edit your .ResX file then rerun ResGen
     // with the /str option, or rebuild your VS project.
-    [global::System.CodeDom.Compiler.GeneratedCodeAttribute("System.Resources.Tools.StronglyTypedResourceBuilder", "18.0.0.0")]
+    [global::System.CodeDom.Compiler.GeneratedCodeAttribute("System.Resources.Tools.StronglyTypedResourceBuilder", "17.0.0.0")]
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute()]
     [global::System.Runtime.CompilerServices.CompilerGeneratedAttribute()]
     public class Strings {
@@ -67,14 +67,7 @@ namespace WpfClient.Resources {
         ///knjigama, izdavačima, kupovinama i listama želja.
         ///
         ///Verzija: 1.0
-        ///
-        ///Autori projekta:
-        ///Tara Šijan - studentkinja Računarstva i automatike na Fakultetu
-        ///tehničkih nauka u Novom Sadu. Na projektu je radila na delu
-        ///funkcionalnosti informacionog sistema sajma knjiga.
-        ///
-        ///Anđelina Bajić - studentkinja Računarstva i automatike na Fakultetu
-        ///tehničkih nauka  [rest of string was truncated]&quot;;.
+        ///.
         /// </summary>
         public static string About_Text {
             get {
