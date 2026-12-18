@@ -113,7 +113,7 @@ namespace Core.Services
 
         public List<Author> GetAuthorsForPublisher(int publisherId)
         {
-            Publisher? publisher = publisherDAO.GetById(publisherId);
+            Publisher? publisher = publisherDAO.GetById(publisherId); 
             if (publisher == null) 
                 return new List<Author>();
 
