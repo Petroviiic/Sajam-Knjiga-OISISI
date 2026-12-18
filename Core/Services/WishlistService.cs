@@ -10,7 +10,7 @@ namespace Core.Services
 {
     public class WishlistService
     {
-        private WishlistDAO wishlistDAO;
+        private WishlistDAO wishlistDAO; 
         private VisitorDAO visitorDAO;
         private PurchaseDAO purchaseDAO;
         private BookDAO bookDAO;
@@ -54,7 +54,7 @@ namespace Core.Services
         }
 
         // 8.15 - lista zelja jednog posetioca
-        public List<Wishlist> GetByVisitorId(int visitorId)
+        public List<Wishlist> GetByVisitorId(int visitorId) 
         {
             return wishlistDAO.GetByVisitorId(visitorId);
         }
