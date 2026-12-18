@@ -6,7 +6,7 @@ using WpfClient.Resources;
 namespace WpfClient.Localization
 {
     /// <summary>
-    /// Centralna klasa za lokalizaciju aplikacije.
+    /// Centralna klasa za lokalizaciju aplikacije. 
     /// Omogucava promenu jezika u runtime-u bez gasenja prozora:
     /// svaki XAML element koji je vezan (Binding) preko LocExtension-a
     /// se automatski osvezi kada se pozove SetLanguage. 
