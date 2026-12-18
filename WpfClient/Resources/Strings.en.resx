@@ -117,182 +117,169 @@
   <resheader name="writer">
     <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
   </resheader>
-	<data name="MainWindow_Title" xml:space="preserve">
+  <data name="MainWindow_Title" xml:space="preserve">
     <value>Book Fair</value>
   </data>
-	<data name="MainWindow_Language" xml:space="preserve">
+  <data name="MainWindow_Language" xml:space="preserve">
     <value>_Language</value>
   </data>
-
-	<data name="Menu_File" xml:space="preserve">
+  <data name="Menu_File" xml:space="preserve">
     <value>_File</value>
   </data>
-	<data name="Menu_New" xml:space="preserve">
+  <data name="Menu_New" xml:space="preserve">
     <value>_New</value>
   </data>
-	<data name="Menu_Save" xml:space="preserve">
+  <data name="Menu_Save" xml:space="preserve">
     <value>_Save</value>
   </data>
-	<data name="Menu_Open" xml:space="preserve">
+  <data name="Menu_Open" xml:space="preserve">
     <value>_Open</value>
   </data>
-	<data name="Menu_Open_Visitors" xml:space="preserve">
+  <data name="Menu_Open_Visitors" xml:space="preserve">
     <value>_Visitors</value>
   </data>
-	<data name="Menu_Open_Books" xml:space="preserve">
+  <data name="Menu_Open_Books" xml:space="preserve">
     <value>_Books</value>
   </data>
-	<data name="Menu_Open_Authors" xml:space="preserve">
+  <data name="Menu_Open_Authors" xml:space="preserve">
     <value>_Authors</value>
   </data>
-	<data name="Menu_Open_Publishers" xml:space="preserve">
+  <data name="Menu_Open_Publishers" xml:space="preserve">
     <value>_Publishers</value>
   </data>
-	<data name="Menu_Close" xml:space="preserve">
+  <data name="Menu_Close" xml:space="preserve">
     <value>_Close</value>
   </data>
-	<data name="Menu_Details" xml:space="preserve">
+  <data name="Menu_Details" xml:space="preserve">
     <value>_Details</value>
   </data>
-	<data name="Menu_Edit" xml:space="preserve">
+  <data name="Menu_Edit" xml:space="preserve">
     <value>_Edit</value>
   </data>
-	<data name="Menu_Edit_Edit" xml:space="preserve">
+  <data name="Menu_Edit_Edit" xml:space="preserve">
     <value>_Edit</value>
   </data>
-	<data name="Menu_Edit_Delete" xml:space="preserve">
+  <data name="Menu_Edit_Delete" xml:space="preserve">
     <value>_Delete</value>
   </data>
-	<data name="Menu_Help" xml:space="preserve">
+  <data name="Menu_Help" xml:space="preserve">
     <value>_Help</value>
   </data>
-	<data name="Menu_Help_About" xml:space="preserve">
+  <data name="Menu_Help_About" xml:space="preserve">
     <value>_About</value>
   </data>
-
-	<data name="Toolbar_AddTooltip" xml:space="preserve">
+  <data name="Toolbar_AddTooltip" xml:space="preserve">
     <value>Add new entity (Ctrl+N)</value>
   </data>
-	<data name="Toolbar_EditTooltip" xml:space="preserve">
+  <data name="Toolbar_EditTooltip" xml:space="preserve">
     <value>Edit selected entity (Ctrl+E)</value>
   </data>
-	<data name="Toolbar_DetailsTooltip" xml:space="preserve">
+  <data name="Toolbar_DetailsTooltip" xml:space="preserve">
     <value>Details (Ctrl+D)</value>
   </data>
-	<data name="Toolbar_DeleteTooltip" xml:space="preserve">
+  <data name="Toolbar_DeleteTooltip" xml:space="preserve">
     <value>Delete selected entity (Del)</value>
   </data>
-	<data name="Toolbar_SearchBoxTooltip" xml:space="preserve">
+  <data name="Toolbar_SearchBoxTooltip" xml:space="preserve">
     <value>Search active tab (Ctrl+F)</value>
   </data>
-	<data name="Toolbar_SearchButtonTooltip" xml:space="preserve">
+  <data name="Toolbar_SearchButtonTooltip" xml:space="preserve">
     <value>Search (Enter)</value>
   </data>
-
-	<data name="Tab_Visitors" xml:space="preserve">
+  <data name="Tab_Visitors" xml:space="preserve">
     <value>Visitors</value>
   </data>
-	<data name="Tab_Authors" xml:space="preserve">
+  <data name="Tab_Authors" xml:space="preserve">
     <value>Authors</value>
   </data>
-	<data name="Tab_Books" xml:space="preserve">
+  <data name="Tab_Books" xml:space="preserve">
     <value>Books</value>
   </data>
-
-	<data name="Common_Col_FirstName" xml:space="preserve">
+  <data name="Common_Col_FirstName" xml:space="preserve">
     <value>First Name</value>
   </data>
-	<data name="Common_Col_LastName" xml:space="preserve">
+  <data name="Common_Col_LastName" xml:space="preserve">
     <value>Last Name</value>
   </data>
-	<data name="Common_Col_Email" xml:space="preserve">
+  <data name="Common_Col_Email" xml:space="preserve">
     <value>Email</value>
   </data>
-
-	<data name="Visitors_Col_CardNumber" xml:space="preserve">
+  <data name="Visitors_Col_CardNumber" xml:space="preserve">
     <value>Membership Card Number</value>
   </data>
-	<data name="Visitors_Col_Address" xml:space="preserve">
+  <data name="Visitors_Col_Address" xml:space="preserve">
     <value>Address</value>
   </data>
-	<data name="Visitors_Col_MembershipYear" xml:space="preserve">
+  <data name="Visitors_Col_MembershipYear" xml:space="preserve">
     <value>Membership Year</value>
   </data>
-	<data name="Visitors_Col_Status" xml:space="preserve">
+  <data name="Visitors_Col_Status" xml:space="preserve">
     <value>Status</value>
   </data>
-	<data name="Visitors_Col_AverageRating" xml:space="preserve">
+  <data name="Visitors_Col_AverageRating" xml:space="preserve">
     <value>Average Rating</value>
   </data>
-
-	<data name="Authors_Col_DateOfBirth" xml:space="preserve">
+  <data name="Authors_Col_DateOfBirth" xml:space="preserve">
     <value>Date of Birth</value>
   </data>
-	<data name="Authors_Col_IdCardNumber" xml:space="preserve">
+  <data name="Authors_Col_IdCardNumber" xml:space="preserve">
     <value>ID Card Number</value>
   </data>
-
-	<data name="Books_Col_ISBN" xml:space="preserve">
+  <data name="Books_Col_ISBN" xml:space="preserve">
     <value>ISBN</value>
   </data>
-	<data name="Books_Col_Title" xml:space="preserve">
+  <data name="Books_Col_Title" xml:space="preserve">
     <value>Title</value>
   </data>
-	<data name="Books_Col_Price" xml:space="preserve">
+  <data name="Books_Col_Price" xml:space="preserve">
     <value>Price</value>
   </data>
-	<data name="Books_Col_YearPublished" xml:space="preserve">
+  <data name="Books_Col_YearPublished" xml:space="preserve">
     <value>Year Published</value>
   </data>
-	<data name="Books_Col_Genre" xml:space="preserve">
+  <data name="Books_Col_Genre" xml:space="preserve">
     <value>Genre</value>
   </data>
-
-	<data name="Paging_Previous" xml:space="preserve">
+  <data name="Paging_Previous" xml:space="preserve">
     <value>← Previous</value>
   </data>
-	<data name="Paging_Next" xml:space="preserve">
+  <data name="Paging_Next" xml:space="preserve">
     <value>Next →</value>
   </data>
-	<data name="Error_Generic" xml:space="preserve">
+  <data name="Error_Generic" xml:space="preserve">
     <value>Error: {0}</value>
   </data>
-
-	<data name="Visitor_NotFound" xml:space="preserve">
+  <data name="Visitor_NotFound" xml:space="preserve">
     <value>Visitor not found.</value>
   </data>
-
-	<data name="Select_Visitor" xml:space="preserve">
+  <data name="Select_Visitor" xml:space="preserve">
     <value>Please select a visitor!</value>
   </data>
-	<data name="Select_Author" xml:space="preserve">
+  <data name="Select_Author" xml:space="preserve">
     <value>Please select an author!</value>
   </data>
-	<data name="Select_Book" xml:space="preserve">
+  <data name="Select_Book" xml:space="preserve">
     <value>Please select a book!</value>
   </data>
-
-	<data name="Select_Visitor_Period" xml:space="preserve">
+  <data name="Select_Visitor_Period" xml:space="preserve">
     <value>Please select a visitor.</value>
   </data>
-	<data name="Select_Author_Period" xml:space="preserve">
+  <data name="Select_Author_Period" xml:space="preserve">
     <value>Please select an author.</value>
   </data>
-	<data name="Select_FirstBook_Period" xml:space="preserve">
+  <data name="Select_FirstBook_Period" xml:space="preserve">
     <value>Please select the first book.</value>
   </data>
-
-	<data name="Save_ConfirmText" xml:space="preserve">
+  <data name="Save_ConfirmText" xml:space="preserve">
     <value>Data has been saved.</value>
   </data>
-	<data name="Save_ConfirmTitle" xml:space="preserve">
+  <data name="Save_ConfirmTitle" xml:space="preserve">
     <value>Saved</value>
   </data>
-
-	<data name="About_Title" xml:space="preserve">
+  <data name="About_Title" xml:space="preserve">
     <value>About</value>
   </data>
-	<data name="About_Text" xml:space="preserve">
+  <data name="About_Text" xml:space="preserve">
     <value>Book Fair - Information System
 This application was developed as a university project and represents
 an information system for managing visitors, authors,
@@ -307,629 +294,466 @@ Lana Kuzminac RA106-2024
 
 </value>
   </data>
-
-	<data name="Paging_PageOf" xml:space="preserve">
+  <data name="Paging_PageOf" xml:space="preserve">
     <value>{0} of {1}</value>
   </data>
-	<data name="AddAuthor_Title" xml:space="preserve">
-  <value>Add Author</value>
-</data>
-
-	<data name="Common_FirstName_Required" xml:space="preserve">
-  <value>First Name *</value>
-</data>
-
-	<data name="Common_LastName_Required" xml:space="preserve">
-  <value>Last Name *</value>
-</data>
-
-	<data name="Author_IdCardNumber_Required" xml:space="preserve">
-  <value>ID Card Number *</value>
-</data>
-
-	<data name="Author_BirthDate_Required" xml:space="preserve">
-  <value>Date of Birth *</value>
-</data>
-
-	<data name="Common_Email_Required" xml:space="preserve">
-  <value>Email *</value>
-</data>
-
-	<data name="Common_Phone_Required" xml:space="preserve">
-  <value>Phone *</value>
-</data>
-
-	<data name="Author_YearsOfExperience_Required" xml:space="preserve">
-  <value>Years of Experience *</value>
-</data>
-
-	<data name="Common_StreetAndNumber_Required" xml:space="preserve">
-  <value>Street and Number *</value>
-</data>
-
-	<data name="Common_City_Required" xml:space="preserve">
-  <value>City *</value>
-</data>
-
-	<data name="Common_Country_Required" xml:space="preserve">
-  <value>Country *</value>
-</data>
-
-	<data name="Common_Cancel" xml:space="preserve">
-  <value>Cancel</value>
-</data>
-
-	<data name="Common_Confirm" xml:space="preserve">
-  <value>Confirm</value>
-</data>
-	<data name="AddBookToAuthor_Title" xml:space="preserve">
-  <value>Add Book to Author</value>
-</data>
-
-	<data name="Books_ISBN_Label" xml:space="preserve">
-  <value>ISBN: </value>
-</data>
-
-	<data name="Books_Year_Label" xml:space="preserve">
-  <value>  |  Year: </value>
-</data>
-
-	<data name="Books_Genre_Label" xml:space="preserve">
-  <value>  |  Genre: </value>
-</data>
-	<data name="AuthorVisitors_Title" xml:space="preserve">
-  <value>Author Visitors</value>
-</data>
-
-	<data name="AuthorVisitors_Header" xml:space="preserve">
-  <value>Author Visitors</value>
-</data>
-
-	<data name="Common_Search_Label" xml:space="preserve">
-  <value>Search:</value>
-</data>
-
-	<data name="Common_Search_Tooltip" xml:space="preserve">
-  <value>Search</value>
-</data>
-
-	<data name="Visitors_Col_MembershipCardNumber" xml:space="preserve">
-  <value>Membership Card Number</value>
-</data>
-
-	<data name="Visitors_Col_Status" xml:space="preserve">
-  <value>Status</value>
-</data>
-
-	<data name="Visitors_Col_Address" xml:space="preserve">
-  <value>Address</value>
-</data>
-	<data name="DeleteAuthor_Title" xml:space="preserve">
-  <value>Delete Author</value>
-</data>
-
-	<data name="DeleteAuthor_ConfirmTitle" xml:space="preserve">
-  <value>Are you sure?</value>
-</data>
-
-	<data name="DeleteAuthor_Message" xml:space="preserve">
-  <value>This will permanently remove the selected author.</value>
-</data>
-
-	<data name="Common_Yes" xml:space="preserve">
-  <value>Yes</value>
-</data>
-
-	<data name="Common_No" xml:space="preserve">
-  <value>No</value>
-</data>
-	<data name="UpdateAuthor_Title" xml:space="preserve">
-  <value>Update Author</value>
-</data>
-
-	<data name="UpdateAuthor_Tab_Info" xml:space="preserve">
-  <value>Information</value>
-</data>
-
-	<data name="UpdateAuthor_Tab_Books" xml:space="preserve">
-  <value>Books</value>
-</data>
-
-	<data name="UpdateAuthor_AddBook" xml:space="preserve">
-  <value>Add Book</value>
-</data>
-
-	<data name="UpdateAuthor_RemoveBook" xml:space="preserve">
-  <value>Remove Book</value>
-</data>
-
-	<data name="Books_ISBN" xml:space="preserve">
-  <value>ISBN</value>
-</data>
-
-	<data name="Books_Title" xml:space="preserve">
-  <value>Title</value>
-</data>
-
-	<data name="Books_Year" xml:space="preserve">
-  <value>Year</value>
-</data>
-
-	<data name="Books_Genre" xml:space="preserve">
-  <value>Genre</value>
-</data>
-	<data name="Common_Address_Required" xml:space="preserve">
-		<value>Address*</value>
-	</data>
-	<data name="BookComparison_Title" xml:space="preserve">
-  <value>Book Comparison</value>
-</data>
-
-	<data name="BookComparison_Header" xml:space="preserve">
-  <value>Book Comparison</value>
-</data>
-
-	<data name="BookComparison_Tab_Wishlist" xml:space="preserve">
-  <value>Wishlist</value>
-</data>
-
-	<data name="BookComparison_Tab_PurchaseDiff" xml:space="preserve">
-  <value>Bought First, Not Second</value>
-</data>
-	<data name="DeleteBook_Title" xml:space="preserve">
-  <value>Delete Book</value>
-</data>
-
-	<data name="DeleteBook_ConfirmTitle" xml:space="preserve">
-  <value>Are you sure?</value>
-</data>
-
-	<data name="DeleteBook_Message" xml:space="preserve">
-  <value>This will permanently remove the selected book.</value>
-</data>
-
-	<data name="Common_Yes" xml:space="preserve">
-  <value>Yes</value>
-</data>
-
-	<data name="Common_No" xml:space="preserve">
-  <value>No</value>
-</data>
-	<data name="SelectAuthor_Title" xml:space="preserve">
-  <value>Select Author</value>
-</data>
-	<data name="AddBook_Title" xml:space="preserve">
-  <value>Add Book</value>
-</data>
-
-	<data name="Books_ISBN_Required" xml:space="preserve">
-  <value>ISBN *</value>
-</data>
-
-	<data name="Books_Title_Required" xml:space="preserve">
-  <value>Title *</value>
-</data>
-
-	<data name="Books_Price_Required" xml:space="preserve">
-  <value>Price *</value>
-</data>
-
-	<data name="Books_Year_Required" xml:space="preserve">
-  <value>Publication Year *</value>
-</data>
-
-	<data name="Books_Genre_Required" xml:space="preserve">
-  <value>Genre *</value>
-</data>
-
-	<data name="Books_PageNumber_Required" xml:space="preserve">
-  <value>Page Number *</value>
-</data>
-
-	<data name="Books_Publisher_Required" xml:space="preserve">
-  <value>Publisher *</value>
-</data>
-
-	<data name="Books_Authors_Required" xml:space="preserve">
-  <value>Authors *</value>
-</data>
-	<data name="AddBookToAuthor_Title" xml:space="preserve">
-  <value>Add Book to Author</value>
-</data>
-
-	<data name="Books_ISBN_Label" xml:space="preserve">
-  <value>ISBN: </value>
-</data>
-
-	<data name="Books_Year_Label" xml:space="preserve">
-  <value>  |  Year: </value>
-</data>
-
-	<data name="Books_Genre_Label" xml:space="preserve">
-  <value>  |  Genre: </value>
-</data>
-	<data name="SelectSecondBook_Title" xml:space="preserve">
-  <value>Select second book</value>
-</data>
-
-	<data name="SelectSecondBook_Header" xml:space="preserve">
-  <value>Select second book for comparison</value>
-</data>
-
-	<data name="SelectSecondBook_Description" xml:space="preserve">
-  <value>Choose a book to compare with the currently selected one.</value>
-</data>
-	<data name="UpdateBook_Title" xml:space="preserve">
-  <value>Update Book</value>
-</data>
-
-	<data name="UpdateBook_AddAuthorTooltip" xml:space="preserve">
-  <value>Add author to book</value>
-</data>
-
-	<data name="UpdateBook_RemoveAuthorTooltip" xml:space="preserve">
-  <value>Remove author</value>
-</data>
-	<data name="Publisher_Code_Required" xml:space="preserve">
-  <value>Code *</value>
-</data>
-
-	<data name="Publisher_Name_Required" xml:space="preserve">
-  <value>Name *</value>
-</data>
-
-	<data name="Publisher_ChiefEditor" xml:space="preserve">
-  <value>Chief Editor</value>
-</data>
-
-	<data name="Publisher_Authors" xml:space="preserve">
-  <value>Authors</value>
-</data>
-
-	<data name="Publisher_Books" xml:space="preserve">
-  <value>Books</value>
-</data>
-	<data name="DeletePublisher_Title" xml:space="preserve">
-  <value>Delete Publisher</value>
-</data>
-
-	<data name="DeletePublisher_ConfirmTitle" xml:space="preserve">
-  <value>Are you sure?</value>
-</data>
-
-	<data name="DeletePublisher_Message" xml:space="preserve">
-  <value>This will permanently remove the selected publisher.</value>
-</data>
-	<data name="PublisherAuthors_Title" xml:space="preserve">
-  <value>Publisher Authors</value>
-</data>
-
-	<data name="PublisherAuthors_Header" xml:space="preserve">
-  <value>Publisher Authors</value>
-</data>
-	<data name="Publishers_Title" xml:space="preserve">
-  <value>Publishers</value>
-</data>
-
-	<data name="Publishers_ShowAuthors" xml:space="preserve">
-  <value>Show Authors</value>
-</data>
-
-	<data name="Tab_Publishers" xml:space="preserve">
-  <value>Publishers</value>
-</data>
-
-	<data name="Publishers_Col_Code" xml:space="preserve">
-  <value>Code</value>
-</data>
-
-	<data name="Publishers_Col_Name" xml:space="preserve">
-  <value>Name</value>
-</data>
-
-	<data name="Publishers_Col_ChiefEditor" xml:space="preserve">
-  <value>Chief Editor</value>
-</data>
-
-	<data name="Publishers_Col_Authors" xml:space="preserve">
-  <value>Authors</value>
-</data>
-
-	<data name="Publishers_Col_Books" xml:space="preserve">
-  <value>Books</value>
-</data>
-
-	<data name="Publishers_Tooltip_Authors" xml:space="preserve">
-  <value>Authors</value>
-</data>
-
-	<data name="Publishers_Tooltip_Books" xml:space="preserve">
-  <value>Books</value>
-</data>
-
-	<data name="Publishers_SetChiefEditor_Title" xml:space="preserve">
-  <value>Set Chief Editor</value>
-</data>
-
-	<data name="Publishers_SetChiefEditor_Instruction" xml:space="preserve">
-  <value>Select a publisher, then select an author belonging to that publisher with at least 5 years of experience.</value>
-</data>
-
-	<data name="Publishers_SetChiefEditor_Button" xml:space="preserve">
-  <value>Set as Chief Editor</value>
-</data>
-
-	<data name="Publishers_Col_Eligibility" xml:space="preserve">
-  <value>Eligible</value>
-</data>
-
-	<data name="Authors_Col_YearsOfExperience" xml:space="preserve">
-  <value>Years of Experience</value>
-</data>
-
-	<data name="Publishers_Update_Title" xml:space="preserve">
-  <value>Edit Publisher</value>
-</data>
-
-	<data name="Publishers_Code_Required" xml:space="preserve">
-  <value>Code *</value>
-</data>
-
-	<data name="Publishers_Name_Required" xml:space="preserve">
-  <value>Name *</value>
-</data>
-
-	<data name="Publishers_ChiefEditor" xml:space="preserve">
-  <value>Chief Editor</value>
-</data>
-
-	<data name="Publishers_Authors" xml:space="preserve">
-  <value>Authors</value>
-</data>
-
-	<data name="Publishers_Books" xml:space="preserve">
-  <value>Books</value>
-</data>
-	<data name="ConfirmDialog_Title" xml:space="preserve">
-  <value>Confirmation</value>
-</data>
-
-	<data name="ConfirmDialog_Question" xml:space="preserve">
-  <value>Are you sure?</value>
-</data>
-
-	<data name="ConfirmDialog_Message" xml:space="preserve">
-  <value>Do you want to proceed with this action?</value>
-</data>
-
-	<data name="Common_No" xml:space="preserve">
-  <value>No</value>
-</data>
-
-	<data name="Common_Yes" xml:space="preserve">
-  <value>Yes</value>
-</data>
-	<data name="AddBookToWishlist_Title" xml:space="preserve">
-  <value>Add Book to Wishlist</value>
-</data>
-
-	<data name="AddBookToWishlist_Add" xml:space="preserve">
-  <value>Add</value>
-</data>
-	<data name="AddVisitor_Title" xml:space="preserve">
-  <value>Add Visitor</value>
-</data>
-
-	<data name="Visitors_CardNumber_Required" xml:space="preserve">
-  <value>Membership Card Number *</value>
-</data>
-
-	<data name="Visitor_BirthDate_Required" xml:space="preserve">
-  <value>Date of Birth *</value>
-</data>
-
-	<data name="Visitor_Phone_Required" xml:space="preserve">
-  <value>Contact Phone *</value>
-</data>
-
-	<data name="Visitor_Status_Required" xml:space="preserve">
-  <value>Status *</value>
-</data>
-
-	<data name="Visitor_Status_Regular" xml:space="preserve">
-  <value>Regular</value>
-</data>
-
-	<data name="Visitor_Status_VIP" xml:space="preserve">
-  <value>VIP</value>
-</data>
-
-	<data name="Visitor_MembershipYear_Required" xml:space="preserve">
-  <value>Membership Year *</value>
-</data>
-	<data name="AuthorsForVisitor_Title" xml:space="preserve">
-  <value>Wishlist Authors</value>
-</data>
-
-	<data name="AuthorsForVisitor_Header" xml:space="preserve">
-  <value>Wishlist Authors</value>
-</data>
-	<data name="DeleteVisitor_Title" xml:space="preserve">
-  <value>Delete Visitor</value>
-</data>
-
-	<data name="DeleteVisitor_ConfirmTitle" xml:space="preserve">
-  <value>Are you sure?</value>
-</data>
-
-	<data name="DeleteVisitor_Message" xml:space="preserve">
-  <value>This will permanently remove the selected visitor.</value>
-</data>
-	<data name="RecordPurchase_Title" xml:space="preserve">
-  <value>Book Purchase</value>
-</data>
-
-	<data name="RecordPurchase_Rating_Required" xml:space="preserve">
-  <value>Rating (1-5) *</value>
-</data>
-
-	<data name="RecordPurchase_Date_Required" xml:space="preserve">
-  <value>Purchase Date *</value>
-</data>
-
-	<data name="RecordPurchase_Comment" xml:space="preserve">
-  <value>Comment</value>
-</data>
-	<data name="UpdateVisitor_Title" xml:space="preserve">
-  <value>Update Visitor</value>
-</data>
-
-	<data name="UpdateVisitor_Tab_Info" xml:space="preserve">
-  <value>Information</value>
-</data>
-
-	<data name="UpdateVisitor_Tab_Purchased" xml:space="preserve">
-  <value>Purchased</value>
-</data>
-
-	<data name="UpdateVisitor_CancelPurchase" xml:space="preserve">
-  <value>Cancel Purchase</value>
-</data>
-
-	<data name="UpdateVisitor_PurchaseDate" xml:space="preserve">
-  <value>Purchase Date</value>
-</data>
-
-	<data name="UpdateVisitor_Rating" xml:space="preserve">
-  <value>Rating</value>
-</data>
-
-	<data name="UpdateVisitor_AverageRating" xml:space="preserve">
-  <value>Average Rating: /</value>
-</data>
-
-	<data name="UpdateVisitor_TotalSpent" xml:space="preserve">
-  <value>Total Spent: 0 RSD</value>
-</data>
-	<data name="UpdateVisitor_Tab_Wishlist" xml:space="preserve">
-  <value>Wishlist</value>
-</data>
-
-	<data name="UpdateVisitor_AddToWishlist" xml:space="preserve">
-  <value>Add</value>
-</data>
-
-	<data name="UpdateVisitor_RemoveFromWishlist" xml:space="preserve">
-  <value>Remove</value>
-</data>
-
-	<data name="UpdateVisitor_RecordPurchase" xml:space="preserve">
-  <value>Purchase</value>
-</data>
-	<data name="Author_NotFound" xml:space="preserve">
-  <value>Author not found.</value>
-</data>
-
-	<data name="Select_Book_Remove" xml:space="preserve">
-  <value>Select the book you want to remove.</value>
-</data>
-
-	<data name="RemoveBookFromAuthor_Title" xml:space="preserve">
-  <value>Remove Book</value>
-</data>
-
-	<data name="RemoveBookFromAuthor_Message" xml:space="preserve">
-  <value>This will remove the relationship between the selected author and book.</value>
-</data>
-	<data name="Select_SecondBook" xml:space="preserve">
-  <value>Please select the second book.</value>
-</data>
-	<data name="Book_NotFound" xml:space="preserve">
-  <value>Book not found.</value>
-</data>
-
-	<data name="RemoveAuthor_Title" xml:space="preserve">
-  <value>Remove author</value>
-</data>
-
-	<data name="RemoveAuthor_Message" xml:space="preserve">
-  <value>Removing will delete the relationship between the selected book and the author.</value>
-</data>
-
-	<data name="Common_None" xml:space="preserve">
-  <value>-</value>
-</data>
-
-	<data name="Select_Publisher" xml:space="preserve">
-  <value>Select a publisher.</value>
-</data>
-
-	<data name="Publisher_ChiefEditorSet" xml:space="preserve">
-  <value>Chief editor has been successfully assigned.</value>
-</data>
-
-	<data name="Success_Title" xml:space="preserve">
-  <value>Success</value>
-</data>
-
-	<data name="Common_Yes" xml:space="preserve">
-  <value>Yes</value>
-</data>
-
-	<data name="Common_No" xml:space="preserve">
-  <value>No</value>
-</data>
-	<data name="Publisher_NotFound" xml:space="preserve">
-  <value>Publisher not found.</value>
-</data>
-	<data name="Purchase_SaveError" xml:space="preserve">
-  <value>Error while saving purchase.</value>
-</data>
-	<data name="Select_Purchase" xml:space="preserve">
-  <value>Select a purchase to cancel.</value>
-</data>
-
-	<data name="Select_Book_For_Purchase" xml:space="preserve">
-  <value>Select a book for purchase.</value>
-</data>
-
-	<data name="Select_Book_To_Remove" xml:space="preserve">
-  <value>Select a book to remove.</value>
-</data>
-
-	<data name="Purchase_Cancel_Title" xml:space="preserve">
-  <value>Cancel Purchase</value>
-</data>
-
-	<data name="Purchase_Cancel_Text" xml:space="preserve">
-  <value>Cancelling will remove the purchase and return the book to the wishlist.</value>
-</data>
-
-	<data name="Purchase_Cancel_Error" xml:space="preserve">
-  <value>Error while cancelling the purchase.</value>
-</data>
-
-	<data name="Purchase_AvgRating" xml:space="preserve">
-  <value>Average rating</value>
-</data>
-
-	<data name="Purchase_TotalSpent" xml:space="preserve">
-  <value>Total spent</value>
-</data>
-
-	<data name="Wishlist_Remove_Title" xml:space="preserve">
-  <value>Remove Book</value>
-</data>
-
-	<data name="Wishlist_Remove_Text" xml:space="preserve">
-  <value>Removing will delete the book from the visitor's wishlist.</value>
-</data>
-
-	<data name="Common_None" xml:space="preserve">
-  <value>None</value>
-</data>
-
-	<data name="Error_Title" xml:space="preserve">
-  <value>Error</value>
-</data>
+  <data name="AddAuthor_Title" xml:space="preserve">
+    <value>Add Author</value>
+  </data>
+  <data name="Common_FirstName_Required" xml:space="preserve">
+    <value>First Name *</value>
+  </data>
+  <data name="Common_LastName_Required" xml:space="preserve">
+    <value>Last Name *</value>
+  </data>
+  <data name="Author_IdCardNumber_Required" xml:space="preserve">
+    <value>ID Card Number *</value>
+  </data>
+  <data name="Author_BirthDate_Required" xml:space="preserve">
+    <value>Date of Birth *</value>
+  </data>
+  <data name="Common_Email_Required" xml:space="preserve">
+    <value>Email *</value>
+  </data>
+  <data name="Common_Phone_Required" xml:space="preserve">
+    <value>Phone *</value>
+  </data>
+  <data name="Author_YearsOfExperience_Required" xml:space="preserve">
+    <value>Years of Experience *</value>
+  </data>
+  <data name="Common_StreetAndNumber_Required" xml:space="preserve">
+    <value>Street and Number *</value>
+  </data>
+  <data name="Common_City_Required" xml:space="preserve">
+    <value>City *</value>
+  </data>
+  <data name="Common_Country_Required" xml:space="preserve">
+    <value>Country *</value>
+  </data>
+  <data name="Common_Cancel" xml:space="preserve">
+    <value>Cancel</value>
+  </data>
+  <data name="Common_Confirm" xml:space="preserve">
+    <value>Confirm</value>
+  </data>
+  <data name="AddBookToAuthor_Title" xml:space="preserve">
+    <value>Add Book to Author</value>
+  </data>
+  <data name="Books_ISBN_Label" xml:space="preserve">
+    <value>ISBN: </value>
+  </data>
+  <data name="Books_Year_Label" xml:space="preserve">
+    <value>  |  Year: </value>
+  </data>
+  <data name="Books_Genre_Label" xml:space="preserve">
+    <value>  |  Genre: </value>
+  </data>
+  <data name="AuthorVisitors_Title" xml:space="preserve">
+    <value>Author Visitors</value>
+  </data>
+  <data name="AuthorVisitors_Header" xml:space="preserve">
+    <value>Author Visitors</value>
+  </data>
+  <data name="Common_Search_Label" xml:space="preserve">
+    <value>Search:</value>
+  </data>
+  <data name="Common_Search_Tooltip" xml:space="preserve">
+    <value>Search</value>
+  </data>
+  <data name="Visitors_Col_MembershipCardNumber" xml:space="preserve">
+    <value>Membership Card Number</value>
+  </data>
+  <data name="DeleteAuthor_Title" xml:space="preserve">
+    <value>Delete Author</value>
+  </data>
+  <data name="DeleteAuthor_ConfirmTitle" xml:space="preserve">
+    <value>Are you sure?</value>
+  </data>
+  <data name="DeleteAuthor_Message" xml:space="preserve">
+    <value>This will permanently remove the selected author.</value>
+  </data>
+  <data name="Common_Yes" xml:space="preserve">
+    <value>Yes</value>
+  </data>
+  <data name="Common_No" xml:space="preserve">
+    <value>No</value>
+  </data>
+  <data name="UpdateAuthor_Title" xml:space="preserve">
+    <value>Update Author</value>
+  </data>
+  <data name="UpdateAuthor_Tab_Info" xml:space="preserve">
+    <value>Information</value>
+  </data>
+  <data name="UpdateAuthor_Tab_Books" xml:space="preserve">
+    <value>Books</value>
+  </data>
+  <data name="UpdateAuthor_AddBook" xml:space="preserve">
+    <value>Add Book</value>
+  </data>
+  <data name="UpdateAuthor_RemoveBook" xml:space="preserve">
+    <value>Remove Book</value>
+  </data>
+  <data name="Books_ISBN" xml:space="preserve">
+    <value>ISBN</value>
+  </data>
+  <data name="Books_Title" xml:space="preserve">
+    <value>Title</value>
+  </data>
+  <data name="Books_Year" xml:space="preserve">
+    <value>Year</value>
+  </data>
+  <data name="Books_Genre" xml:space="preserve">
+    <value>Genre</value>
+  </data>
+  <data name="Common_Address_Required" xml:space="preserve">
+    <value>Address*</value>
+  </data>
+  <data name="BookComparison_Title" xml:space="preserve">
+    <value>Book Comparison</value>
+  </data>
+  <data name="BookComparison_Header" xml:space="preserve">
+    <value>Book Comparison</value>
+  </data>
+  <data name="BookComparison_Tab_Wishlist" xml:space="preserve">
+    <value>Wishlist</value>
+  </data>
+  <data name="BookComparison_Tab_PurchaseDiff" xml:space="preserve">
+    <value>Bought First, Not Second</value>
+  </data>
+  <data name="DeleteBook_Title" xml:space="preserve">
+    <value>Delete Book</value>
+  </data>
+  <data name="DeleteBook_ConfirmTitle" xml:space="preserve">
+    <value>Are you sure?</value>
+  </data>
+  <data name="DeleteBook_Message" xml:space="preserve">
+    <value>This will permanently remove the selected book.</value>
+  </data>
+  <data name="SelectAuthor_Title" xml:space="preserve">
+    <value>Select Author</value>
+  </data>
+  <data name="AddBook_Title" xml:space="preserve">
+    <value>Add Book</value>
+  </data>
+  <data name="Books_ISBN_Required" xml:space="preserve">
+    <value>ISBN *</value>
+  </data>
+  <data name="Books_Title_Required" xml:space="preserve">
+    <value>Title *</value>
+  </data>
+  <data name="Books_Price_Required" xml:space="preserve">
+    <value>Price *</value>
+  </data>
+  <data name="Books_Year_Required" xml:space="preserve">
+    <value>Publication Year *</value>
+  </data>
+  <data name="Books_Genre_Required" xml:space="preserve">
+    <value>Genre *</value>
+  </data>
+  <data name="Books_PageNumber_Required" xml:space="preserve">
+    <value>Page Number *</value>
+  </data>
+  <data name="Books_Publisher_Required" xml:space="preserve">
+    <value>Publisher *</value>
+  </data>
+  <data name="Books_Authors_Required" xml:space="preserve">
+    <value>Authors *</value>
+  </data>
+  <data name="SelectSecondBook_Title" xml:space="preserve">
+    <value>Select second book</value>
+  </data>
+  <data name="SelectSecondBook_Header" xml:space="preserve">
+    <value>Select second book for comparison</value>
+  </data>
+  <data name="SelectSecondBook_Description" xml:space="preserve">
+    <value>Choose a book to compare with the currently selected one.</value>
+  </data>
+  <data name="UpdateBook_Title" xml:space="preserve">
+    <value>Update Book</value>
+  </data>
+  <data name="UpdateBook_AddAuthorTooltip" xml:space="preserve">
+    <value>Add author to book</value>
+  </data>
+  <data name="UpdateBook_RemoveAuthorTooltip" xml:space="preserve">
+    <value>Remove author</value>
+  </data>
+  <data name="Publisher_Code_Required" xml:space="preserve">
+    <value>Code *</value>
+  </data>
+  <data name="Publisher_Name_Required" xml:space="preserve">
+    <value>Name *</value>
+  </data>
+  <data name="Publisher_ChiefEditor" xml:space="preserve">
+    <value>Chief Editor</value>
+  </data>
+  <data name="Publisher_Authors" xml:space="preserve">
+    <value>Authors</value>
+  </data>
+  <data name="Publisher_Books" xml:space="preserve">
+    <value>Books</value>
+  </data>
+  <data name="DeletePublisher_Title" xml:space="preserve">
+    <value>Delete Publisher</value>
+  </data>
+  <data name="DeletePublisher_ConfirmTitle" xml:space="preserve">
+    <value>Are you sure?</value>
+  </data>
+  <data name="DeletePublisher_Message" xml:space="preserve">
+    <value>This will permanently remove the selected publisher.</value>
+  </data>
+  <data name="PublisherAuthors_Title" xml:space="preserve">
+    <value>Publisher Authors</value>
+  </data>
+  <data name="PublisherAuthors_Header" xml:space="preserve">
+    <value>Publisher Authors</value>
+  </data>
+  <data name="Publishers_Title" xml:space="preserve">
+    <value>Publishers</value>
+  </data>
+  <data name="Publishers_ShowAuthors" xml:space="preserve">
+    <value>Show Authors</value>
+  </data>
+  <data name="Tab_Publishers" xml:space="preserve">
+    <value>Publishers</value>
+  </data>
+  <data name="Publishers_Col_Code" xml:space="preserve">
+    <value>Code</value>
+  </data>
+  <data name="Publishers_Col_Name" xml:space="preserve">
+    <value>Name</value>
+  </data>
+  <data name="Publishers_Col_ChiefEditor" xml:space="preserve">
+    <value>Chief Editor</value>
+  </data>
+  <data name="Publishers_Col_Authors" xml:space="preserve">
+    <value>Authors</value>
+  </data>
+  <data name="Publishers_Col_Books" xml:space="preserve">
+    <value>Books</value>
+  </data>
+  <data name="Publishers_Tooltip_Authors" xml:space="preserve">
+    <value>Authors</value>
+  </data>
+  <data name="Publishers_Tooltip_Books" xml:space="preserve">
+    <value>Books</value>
+  </data>
+  <data name="Publishers_SetChiefEditor_Title" xml:space="preserve">
+    <value>Set Chief Editor</value>
+  </data>
+  <data name="Publishers_SetChiefEditor_Instruction" xml:space="preserve">
+    <value>Select a publisher, then select an author belonging to that publisher with at least 5 years of experience.</value>
+  </data>
+  <data name="Publishers_SetChiefEditor_Button" xml:space="preserve">
+    <value>Set as Chief Editor</value>
+  </data>
+  <data name="Publishers_Col_Eligibility" xml:space="preserve">
+    <value>Eligible</value>
+  </data>
+  <data name="Authors_Col_YearsOfExperience" xml:space="preserve">
+    <value>Years of Experience</value>
+  </data>
+  <data name="Publishers_Update_Title" xml:space="preserve">
+    <value>Edit Publisher</value>
+  </data>
+  <data name="Publishers_Code_Required" xml:space="preserve">
+    <value>Code *</value>
+  </data>
+  <data name="Publishers_Name_Required" xml:space="preserve">
+    <value>Name *</value>
+  </data>
+  <data name="Publishers_ChiefEditor" xml:space="preserve">
+    <value>Chief Editor</value>
+  </data>
+  <data name="Publishers_Authors" xml:space="preserve">
+    <value>Authors</value>
+  </data>
+  <data name="Publishers_Books" xml:space="preserve">
+    <value>Books</value>
+  </data>
+  <data name="ConfirmDialog_Title" xml:space="preserve">
+    <value>Confirmation</value>
+  </data>
+  <data name="ConfirmDialog_Question" xml:space="preserve">
+    <value>Are you sure?</value>
+  </data>
+  <data name="ConfirmDialog_Message" xml:space="preserve">
+    <value>Do you want to proceed with this action?</value>
+  </data>
+  <data name="AddBookToWishlist_Title" xml:space="preserve">
+    <value>Add Book to Wishlist</value>
+  </data>
+  <data name="AddBookToWishlist_Add" xml:space="preserve">
+    <value>Add</value>
+  </data>
+  <data name="AddVisitor_Title" xml:space="preserve">
+    <value>Add Visitor</value>
+  </data>
+  <data name="Visitors_CardNumber_Required" xml:space="preserve">
+    <value>Membership Card Number *</value>
+  </data>
+  <data name="Visitor_BirthDate_Required" xml:space="preserve">
+    <value>Date of Birth *</value>
+  </data>
+  <data name="Visitor_Phone_Required" xml:space="preserve">
+    <value>Contact Phone *</value>
+  </data>
+  <data name="Visitor_Status_Required" xml:space="preserve">
+    <value>Status *</value>
+  </data>
+  <data name="Visitor_Status_Regular" xml:space="preserve">
+    <value>Regular</value>
+  </data>
+  <data name="Visitor_Status_VIP" xml:space="preserve">
+    <value>VIP</value>
+  </data>
+  <data name="Visitor_MembershipYear_Required" xml:space="preserve">
+    <value>Membership Year *</value>
+  </data>
+  <data name="AuthorsForVisitor_Title" xml:space="preserve">
+    <value>Wishlist Authors</value>
+  </data>
+  <data name="AuthorsForVisitor_Header" xml:space="preserve">
+    <value>Wishlist Authors</value>
+  </data>
+  <data name="DeleteVisitor_Title" xml:space="preserve">
+    <value>Delete Visitor</value>
+  </data>
+  <data name="DeleteVisitor_ConfirmTitle" xml:space="preserve">
+    <value>Are you sure?</value>
+  </data>
+  <data name="DeleteVisitor_Message" xml:space="preserve">
+    <value>This will permanently remove the selected visitor.</value>
+  </data>
+  <data name="RecordPurchase_Title" xml:space="preserve">
+    <value>Book Purchase</value>
+  </data>
+  <data name="RecordPurchase_Rating_Required" xml:space="preserve">
+    <value>Rating (1-5) *</value>
+  </data>
+  <data name="RecordPurchase_Date_Required" xml:space="preserve">
+    <value>Purchase Date *</value>
+  </data>
+  <data name="RecordPurchase_Comment" xml:space="preserve">
+    <value>Comment</value>
+  </data>
+  <data name="UpdateVisitor_Title" xml:space="preserve">
+    <value>Update Visitor</value>
+  </data>
+  <data name="UpdateVisitor_Tab_Info" xml:space="preserve">
+    <value>Information</value>
+  </data>
+  <data name="UpdateVisitor_Tab_Purchased" xml:space="preserve">
+    <value>Purchased</value>
+  </data>
+  <data name="UpdateVisitor_CancelPurchase" xml:space="preserve">
+    <value>Cancel Purchase</value>
+  </data>
+  <data name="UpdateVisitor_PurchaseDate" xml:space="preserve">
+    <value>Purchase Date</value>
+  </data>
+  <data name="UpdateVisitor_Rating" xml:space="preserve">
+    <value>Rating</value>
+  </data>
+  <data name="UpdateVisitor_AverageRating" xml:space="preserve">
+    <value>Average Rating: /</value>
+  </data>
+  <data name="UpdateVisitor_TotalSpent" xml:space="preserve">
+    <value>Total Spent: 0 RSD</value>
+  </data>
+  <data name="UpdateVisitor_Tab_Wishlist" xml:space="preserve">
+    <value>Wishlist</value>
+  </data>
+  <data name="UpdateVisitor_AddToWishlist" xml:space="preserve">
+    <value>Add</value>
+  </data>
+  <data name="UpdateVisitor_RemoveFromWishlist" xml:space="preserve">
+    <value>Remove</value>
+  </data>
+  <data name="UpdateVisitor_RecordPurchase" xml:space="preserve">
+    <value>Purchase</value>
+  </data>
+  <data name="Author_NotFound" xml:space="preserve">
+    <value>Author not found.</value>
+  </data>
+  <data name="Select_Book_Remove" xml:space="preserve">
+    <value>Select the book you want to remove.</value>
+  </data>
+  <data name="RemoveBookFromAuthor_Title" xml:space="preserve">
+    <value>Remove Book</value>
+  </data>
+  <data name="RemoveBookFromAuthor_Message" xml:space="preserve">
+    <value>This will remove the relationship between the selected author and book.</value>
+  </data>
+  <data name="Select_SecondBook" xml:space="preserve">
+    <value>Please select the second book.</value>
+  </data>
+  <data name="Book_NotFound" xml:space="preserve">
+    <value>Book not found.</value>
+  </data>
+  <data name="RemoveAuthor_Title" xml:space="preserve">
+    <value>Remove author</value>
+  </data>
+  <data name="RemoveAuthor_Message" xml:space="preserve">
+    <value>Removing will delete the relationship between the selected book and the author.</value>
+  </data>
+  <data name="Common_None" xml:space="preserve">
+    <value>None</value>
+  </data>
+  <data name="Select_Publisher" xml:space="preserve">
+    <value>Select a publisher.</value>
+  </data>
+  <data name="Publisher_ChiefEditorSet" xml:space="preserve">
+    <value>Chief editor has been successfully assigned.</value>
+  </data>
+  <data name="Success_Title" xml:space="preserve">
+    <value>Success</value>
+  </data>
+  <data name="Publisher_NotFound" xml:space="preserve">
+    <value>Publisher not found.</value>
+  </data>
+  <data name="Purchase_SaveError" xml:space="preserve">
+    <value>Error while saving purchase.</value>
+  </data>
+  <data name="Select_Purchase" xml:space="preserve">
+    <value>Select a purchase to cancel.</value>
+  </data>
+  <data name="Select_Book_For_Purchase" xml:space="preserve">
+    <value>Select a book for purchase.</value>
+  </data>
+  <data name="Select_Book_To_Remove" xml:space="preserve">
+    <value>Select a book to remove.</value>
+  </data>
+  <data name="Purchase_Cancel_Title" xml:space="preserve">
+    <value>Cancel Purchase</value>
+  </data>
+  <data name="Purchase_Cancel_Text" xml:space="preserve">
+    <value>Cancelling will remove the purchase and return the book to the wishlist.</value>
+  </data>
+  <data name="Purchase_Cancel_Error" xml:space="preserve">
+    <value>Error while cancelling the purchase.</value>
+  </data>
+  <data name="Purchase_AvgRating" xml:space="preserve">
+    <value>Average rating</value>
+  </data>
+  <data name="Purchase_TotalSpent" xml:space="preserve">
+    <value>Total spent</value>
+  </data>
+  <data name="Wishlist_Remove_Title" xml:space="preserve">
+    <value>Remove Book</value>
+  </data>
+  <data name="Wishlist_Remove_Text" xml:space="preserve">
+    <value>Removing will delete the book from the visitor's wishlist.</value>
+  </data>
+  <data name="Error_Title" xml:space="preserve">
+    <value>Error</value>
+  </data>
+  <data name="PublisherBooks_Header" xml:space="preserve">
+    <value>Publisher Books</value>
+  </data>
+  <data name="PublisherBooks_Title" xml:space="preserve">
+    <value>Publisher Books</value>
+  </data>
+  <data name="Publishers_ShowBooks" xml:space="preserve">
+    <value>Show Books</value>
+  </data>
 </root>

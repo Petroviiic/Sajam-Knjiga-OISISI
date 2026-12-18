@@ -1044,6 +1044,24 @@ namespace WpfClient.Resources {
         }
         
         /// <summary>
+        ///   Looks up a localized string similar to Knjige izdavača.
+        /// </summary>
+        public static string PublisherBooks_Header {
+            get {
+                return ResourceManager.GetString("PublisherBooks_Header", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Izdavač knjige.
+        /// </summary>
+        public static string PublisherBooks_Title {
+            get {
+                return ResourceManager.GetString("PublisherBooks_Title", resourceCulture);
+            }
+        }
+        
+        /// <summary>
         ///   Looks up a localized string similar to Autori.
         /// </summary>
         public static string Publishers_Authors {
@@ -1175,6 +1193,15 @@ namespace WpfClient.Resources {
         public static string Publishers_ShowAuthors {
             get {
                 return ResourceManager.GetString("Publishers_ShowAuthors", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Prikaži knjige.
+        /// </summary>
+        public static string Publishers_ShowBooks {
+            get {
+                return ResourceManager.GetString("Publishers_ShowBooks", resourceCulture);
             }
         }
         
