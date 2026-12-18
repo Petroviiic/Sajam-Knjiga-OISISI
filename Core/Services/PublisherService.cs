@@ -127,7 +127,7 @@ namespace Core.Services
         }
          
 
-        //#postavljanje_sefa_izdavaca  Chief Editor 8.26 
+        //#postavljanje_sefa_izdavaca  Chief Editor 8.26  
         public bool SetChiefEditor(int publisherId, int authorId)
         {
             Publisher? publisher = publisherDAO.GetById(publisherId);
