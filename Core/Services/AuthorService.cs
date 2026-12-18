@@ -224,5 +224,33 @@ namespace Core.Services
 
             return authors;
         }
+
+
+        public List<Author> GetAuthorsOnVisitorWishlist(int visitorId)
+        {
+            var visitorBookDAO = new WishlistDAO();
+
+            var bookIds = visitorBookDAO
+                .GetByVisitorId(visitorId)
+                .Select(vb => vb.BookId)
+                .ToList();
+
+            var authorIds = authorBookRelationDAO
+                .GetAll()
+                .Where(ab => bookIds.Contains(ab.BookId))
+                .Select(ab => ab.AuthorId)
+                .Distinct()
+                .ToList();
+
+            var authors = authorIds
+                .Select(id => authorDAO.GetById(id))
+                .Where(a => a != null)
+                .Cast<Author>()
+                .ToList();
+
+            LoadAllRelations(authors);
+
+            return authors;
+        }
     }
 }

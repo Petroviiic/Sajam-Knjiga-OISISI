@@ -65,7 +65,15 @@ namespace Core.Services
 
             return bookDAO.Remove(id);
         }
-
+        // ===================== AUTORI KNJIGE 8.24 =====================
+        // Vraca autore koji su napisali datu knjigu
+        public List<int> GetAuthorIdsForBook(int bookId)
+        {
+            return authorBookRelationDAO
+                .GetByBookId(bookId)
+                .Select(ab => ab.AuthorId)
+                .ToList();
+        }
         public Book? GetById(int id)
         {
             return bookDAO.GetById(id);
