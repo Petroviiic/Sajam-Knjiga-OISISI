@@ -748,5 +748,10 @@ Lana Kuzminac RA106-2024
   </data>
   <data name="Publishers_ShowBooks" xml:space="preserve">
     <value>Prikaži knjige</value>
+  <data name="Wishlist_Remove_Title" xml:space="preserve">
+    <value>Ukloni knjigu</value>
+  </data>
+  <data name="Wishlist_Remove_Text" xml:space="preserve">
+    <value>Uklanjanje će obrisati knjigu sa liste želja posetioca.</value>
   </data>
 </root>

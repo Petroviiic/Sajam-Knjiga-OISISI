@@ -113,21 +113,21 @@ namespace Core.Services
 
         public List<Author> GetAuthorsForPublisher(int publisherId)
         {
-            Publisher? publisher = publisherDAO.GetById(publisherId);
+            Publisher? publisher = publisherDAO.GetById(publisherId); 
             if (publisher == null) 
                 return new List<Author>();
 
             HashSet<int> authorIds = getPublisherAuthorIds(publisher);
-
+             
             return authorIds
                 .Select(id => authorDAO.GetById(id))
                 .Where(a => a != null)
                 .Cast<Author>()
-                .ToList();
+                .ToList(); 
         }
+         
 
-
-        //#postavljanje_sefa_izdavaca  Chief Editor 8.26 
+        //#postavljanje_sefa_izdavaca  Chief Editor 8.26  
         public bool SetChiefEditor(int publisherId, int authorId)
         {
             Publisher? publisher = publisherDAO.GetById(publisherId);
@@ -136,7 +136,7 @@ namespace Core.Services
             Author? author = authorDAO.GetById(authorId);
             if (author == null) return false;
 
-            // Validacija - minimum 5 godina iskustva
+            // Validacija je da treba minimum 5 godina iskustva
             if (author.YearsOfExperience < 5)
                 throw new Exception(
                     $"Autor '{author.FirstName} {author.LastName}' nema dovoljno iskustva. " +

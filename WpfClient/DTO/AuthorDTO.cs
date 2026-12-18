@@ -14,7 +14,7 @@ namespace WpfClient.DTO
         public string IdCardNumber { get; set; }
         public DateTime DateOfBirth { get; set; }
         public string Email { get; set; }
-        // Potrebno za 8.26 - validacija sefa izdavaca (min 5 god iskustva)
+        // Potrebno za 8.26 - validacija sefa izdavaca (min 5 god iskustva) 
         public int YearsOfExperience { get; set; }
         // Za prikaz adrese u gridu
         public string Address { get; set; }

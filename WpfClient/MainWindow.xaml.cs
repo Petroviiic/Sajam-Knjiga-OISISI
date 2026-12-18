@@ -272,7 +272,7 @@ namespace WpfClient
             }
         }
 
-        // ===================== SORTIRANJE I PAGINACIJA 8.20 =====================
+        // ================ SORTIRANJE I PAGINACIJA 8.20 =====================
 
         private void Grid_Sorting(object sender, DataGridSortingEventArgs e)
         {
