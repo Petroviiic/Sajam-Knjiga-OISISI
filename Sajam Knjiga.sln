@@ -8,6 +8,9 @@ EndProject
 Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "Core", "Core\Core.csproj", "{34C99448-B9C6-4F44-B323-4B7B778810F8}"
 EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "WpfClient", "WpfClient\WpfClient.csproj", "{74D1262C-BECA-493B-8BCF-B4640AFB995A}"
+	ProjectSection(ProjectDependencies) = postProject
+		{34C99448-B9C6-4F44-B323-4B7B778810F8} = {34C99448-B9C6-4F44-B323-4B7B778810F8}
+	EndProjectSection
 EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution

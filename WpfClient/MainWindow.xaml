@@ -3,10 +3,231 @@
         xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
         xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
         xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:loc="clr-namespace:WpfClient.Localization"
         xmlns:local="clr-namespace:WpfClient"
         mc:Ignorable="d"
-        Title="MainWindow" Height="450" Width="800">
+        Title="{loc:Loc MainWindow_Title}" MinHeight="520" MinWidth="820"
+        WindowStartupLocation="CenterScreen">
     <Grid>
+        <DockPanel Background="{StaticResource PaperBrush}">
+            <Menu DockPanel.Dock="Top">
+                <MenuItem Header="{loc:Loc Menu_File}">
+                    <MenuItem Header="{loc:Loc Menu_New}" Click="New" InputGestureText="Ctrl+N">
+                        <MenuItem.Icon>
+                            <Image Source="Resources/add.png" Width="16"/>
+                        </MenuItem.Icon>
+                    </MenuItem>
+                    <MenuItem Header="{loc:Loc Menu_Save}" Click="Save" InputGestureText="Ctrl+S">
+                        <MenuItem.Icon>
+                            <Image Source="Resources/save.png" Width="16"/>
+                        </MenuItem.Icon>
+                    </MenuItem>
+                    <MenuItem Header="{loc:Loc Menu_Open}">
+                        <MenuItem.Icon>
+                            <Image Source="Resources/open.png" Width="16"/>
+                        </MenuItem.Icon>
+                        <MenuItem Header="{loc:Loc Menu_Open_Visitors}" Click="Visitors" InputGestureText="Ctrl+1">
+                            <MenuItem.Icon>
+                                <Image Source="Resources/open.png" Width="16"/>
+                            </MenuItem.Icon>
+                        </MenuItem>
+                        <MenuItem Header="{loc:Loc Menu_Open_Books}" Click="Books" InputGestureText="Ctrl+2">
+                            <MenuItem.Icon>
+                                <Image Source="Resources/open.png" Width="16"/>
+                            </MenuItem.Icon>
+                        </MenuItem>
+                        <MenuItem Header="{loc:Loc Menu_Open_Authors}" Click="Authors" InputGestureText="Ctrl+3">
+                            <MenuItem.Icon>
+                                <Image Source="Resources/open.png" Width="16"/>
+                            </MenuItem.Icon>
+                        </MenuItem>
+                        <MenuItem Header="{loc:Loc Menu_Open_Publishers}" Click="OpenPublishersWindow" InputGestureText="Ctrl+4">
+                            <MenuItem.Icon>
+                                <Image Source="Resources/open.png" Width="16"/>
+                            </MenuItem.Icon>
+                        </MenuItem>
+                        <Separator/>
+                        <MenuItem Header="{loc:Loc Menu_Close}" Click="Close" InputGestureText="Alt+F4">
+                            <MenuItem.Icon>
+                                <Image Source="Resources/delete.png" Width="16"/>
+                            </MenuItem.Icon>
+                        </MenuItem>
+                    </MenuItem>
+                    <MenuItem Header="{loc:Loc Menu_Details}" Click="Details" InputGestureText="Ctrl+D">
+                        <MenuItem.Icon>
+                            <Image Source="Resources/details.png" Width="16"/>
+                        </MenuItem.Icon>
+                    </MenuItem>
+                </MenuItem>
+                <MenuItem Header="{loc:Loc Menu_Edit}">
+                    <MenuItem Header="{loc:Loc Menu_Edit_Edit}" Click="Edit" InputGestureText="Ctrl+E">
+                        <MenuItem.Icon>
+                            <Image Source="Resources/edit.png" Width="16"/>
+                        </MenuItem.Icon>
+                    </MenuItem>
+                    <MenuItem Header="{loc:Loc Menu_Edit_Delete}" Click="Delete" InputGestureText="Del">
+                        <MenuItem.Icon>
+                            <Image Source="Resources/delete.png" Width="16"/>
+                        </MenuItem.Icon>
+                    </MenuItem>
+                </MenuItem>
+                <MenuItem Header="{loc:Loc Menu_Help}">
+                    <MenuItem Header="{loc:Loc Menu_Help_About}" Click="OpenAbout" InputGestureText="F1">
+                        <MenuItem.Icon>
+                            <Image Source="Resources/open.png" Width="16"/>
+                        </MenuItem.Icon>
+                    </MenuItem>
+                    <MenuItem Header="{loc:Loc MainWindow_Language}">
+                        <MenuItem Header="Srpski" Click="SwitchToSerbian"/>
+                        <MenuItem Header="English" Click="SwitchToEnglish"/>
+                    </MenuItem>
+                </MenuItem>
+            </Menu>
+            <DockPanel DockPanel.Dock="Top" Background="{StaticResource ParchmentBrush}" MinHeight="38">
+                <Button Click="New"
+            Style="{StaticResource AddButtonStyle}"
+            Padding="4"
+            Width="38" Height="34" ToolTip="{loc:Loc Toolbar_AddTooltip}">
+                    <Image Source="Resources/add.png" Width="18"/>
+                </Button>
+                <Button Click="Edit"
+            Style="{StaticResource EditButtonStyle}"
+            Padding="4"
+            Width="38" Height="34" ToolTip="{loc:Loc Toolbar_EditTooltip}">
+                    <Image Source="/Resources/edit.png" Width="18"/>
+                </Button>
+                <Button Click="Details"
+        Padding="4"
+        Width="38"
+        Height="34"
+        ToolTip="{loc:Loc Toolbar_DetailsTooltip}">
+                    <Image Source="Resources/details.png" Width="18"/>
+                </Button>
+                <Button Click="Delete"
+            Style="{StaticResource DeleteButtonStyle}"
+            Padding="4"
+            Width="38" Height="34" ToolTip="{loc:Loc Toolbar_DeleteTooltip}">
+                    <Image Width="18" Source="/Resources/delete.png"/>
+                </Button>
 
+                <Separator/>
+
+                <StackPanel Orientation="Horizontal" HorizontalAlignment="Right">
+                    <TextBox x:Name="SearchBox"
+                 Width="260"
+                 Margin="5,0"
+                 ToolTip="{loc:Loc Toolbar_SearchBoxTooltip}"
+                 KeyDown="SearchBox_KeyDown"/>
+                    <Button Click="Search"
+                Padding="4"
+                Width="38" Height="34" ToolTip="{loc:Loc Toolbar_SearchButtonTooltip}">
+                        <Image Source="Resources/search.png" Width="18"/>
+                    </Button>
+                </StackPanel>
+            </DockPanel>
+            
+             <StatusBar DockPanel.Dock="Bottom" Height="30">
+     <StatusBarItem>
+         <TextBlock Text="{loc:Loc MainWindow_Title}" Width="100" TextAlignment="Center" />
+     </StatusBarItem>
+     <Separator/>
+     <StatusBarItem>
+         <TextBlock x:Name="currentTabTextBlock" Text="{loc:Loc Tab_Visitors}" Width="90" TextAlignment="Center"></TextBlock>
+     </StatusBarItem>
+     <Separator/>
+     <StatusBarItem HorizontalAlignment="Right">
+         <TextBlock x:Name="dateTextBlock" Width="100" TextAlignment="Center"></TextBlock>
+     </StatusBarItem>
+     <StatusBarItem HorizontalAlignment="Right">
+         <TextBlock x:Name="clockTextBlock" Width="90" TextAlignment="Center"></TextBlock>
+     </StatusBarItem>
+ </StatusBar>
+
+ <TabControl x:Name="MainTabControl"
+             SelectionChanged="MainTabControl_SelectionChanged">
+     <TabItem x:Name="VisitorsTab">
+         <TabItem.Header>
+             <StackPanel Orientation="Horizontal">
+                 <TextBlock Text="👥" Margin="0,0,6,0" FontFamily="Segoe UI Emoji"/>
+                 <TextBlock Text="{loc:Loc Tab_Visitors}"/>
+             </StackPanel>
+         </TabItem.Header>
+         <Grid Margin="10">
+             <Grid.RowDefinitions>
+                 <RowDefinition Height="Auto"/>
+                 <RowDefinition Height="*"/>
+                 <RowDefinition Height="Auto"/>
+             </Grid.RowDefinitions>
+
+             <DataGrid Grid.Row="0"
+   Grid.RowSpan="2"
+   AutoGenerateColumns="False"
+   x:Name="VisitorsGrid"
+   ItemsSource="{Binding Visitors, UpdateSourceTrigger=PropertyChanged}"
+   SelectedItem="{Binding SelectedVisitor, UpdateSourceTrigger=PropertyChanged}"
+   SelectionMode="Single"
+   CanUserSortColumns="True"
+   ColumnHeaderStyle="{StaticResource SortableDataGridColumnHeaderStyle}"
+   Sorting="Grid_Sorting"
+   IsReadOnly="True">
+
+                 <DataGrid.Columns>
+                     <DataGridTextColumn Header="{loc:Loc Visitors_Col_CardNumber}" SortMemberPath="MembershipCardNumber" Binding="{Binding MembershipCardNumber}" Width="*" />
+                     <DataGridTextColumn Header="{loc:Loc Common_Col_FirstName}" SortMemberPath="FirstName" Binding="{Binding FirstName}" Width="*" />
+                     <DataGridTextColumn Header="{loc:Loc Common_Col_LastName}" SortMemberPath="LastName" Binding="{Binding LastName}" Width="*" />
+                     <DataGridTextColumn Header="{loc:Loc Visitors_Col_Address}" SortMemberPath="Address" Binding="{Binding Address}" Width="2*" />
+                     <DataGridTextColumn Header="{loc:Loc Visitors_Col_MembershipYear}" SortMemberPath="MembershipYear" Binding="{Binding MembershipYear}" Width="*" />
+                     <DataGridTemplateColumn Header="{loc:Loc Visitors_Col_Status}" SortMemberPath="Status" Width="*">
+                         <DataGridTemplateColumn.CellTemplate>
+                             <DataTemplate>
+                                 <Border HorizontalAlignment="Left" VerticalAlignment="Center">
+                                     <Border.Style>
+                                         <Style TargetType="Border">
+                                             <Setter Property="Background" Value="{StaticResource VeryLightGreenBrush}"/>
+                                             <Setter Property="CornerRadius" Value="6"/>
+                                             <Setter Property="Padding" Value="6,1"/>
+                                             <Style.Triggers>
+                                                 <DataTrigger Binding="{Binding Status}" Value="VIP">
+                                                     <Setter Property="Background" Value="{StaticResource PurpleBrush}"/>
+                                                 </DataTrigger>
+                                             </Style.Triggers>
+                                         </Style>
+                                     </Border.Style>
+                                     <TextBlock Text="{Binding Status}" FontWeight="SemiBold" FontSize="12">
+                                         <TextBlock.Style>
+                                             <Style TargetType="TextBlock">
+                                                 <Setter Property="Foreground" Value="{StaticResource PrimaryGreenBrush}"/>
+                                                 <Style.Triggers>
+                                                     <DataTrigger Binding="{Binding Status}" Value="VIP">
+                                                         <Setter Property="Foreground" Value="White"/>
+                                                     </DataTrigger>
+                                                 </Style.Triggers>
+                                             </Style>
+                                         </TextBlock.Style>
+                                     </TextBlock>
+                                 </Border>
+                             </DataTemplate>
+                         </DataGridTemplateColumn.CellTemplate>
+                     </DataGridTemplateColumn>
+                     <DataGridTemplateColumn Header="{loc:Loc Visitors_Col_AverageRating}" SortMemberPath="AverageRating" Width="*">
+                         <DataGridTemplateColumn.CellTemplate>
+                             <DataTemplate>
+                                 <TextBlock>
+                                     <Run Text="★ " Foreground="{StaticResource PurpleBrush}"/>
+                                     <Run Text="{Binding AverageRating, StringFormat={}{0:F1}}"/>
+                                 </TextBlock>
+                             </DataTemplate>
+                         </DataGridTemplateColumn.CellTemplate>
+                     </DataGridTemplateColumn>
+                 </DataGrid.Columns>
+             </DataGrid>
+             <StackPanel Grid.Row="2" Orientation="Horizontal" HorizontalAlignment="Right" Margin="0,8,0,0">
+                 <Button x:Name="VisitorsPrevButton" Content="{loc:Loc Paging_Previous}" Width="110" Margin="4" Click="PreviousPage_Click"/>
+                 <TextBlock x:Name="VisitorsPageText" Width="110" TextAlignment="Center" VerticalAlignment="Center"/>
+                 <Button x:Name="VisitorsNextButton" Content="{loc:Loc Paging_Next}" Width="110" Margin="4" Click="NextPage_Click" Style="{StaticResource AddButtonStyle}"/>
+             </StackPanel>
+         </Grid>
+     </TabItem>
+        </DockPanel>
     </Grid>
 </Window>
