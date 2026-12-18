@@ -1,12 +1,10 @@
 ﻿using Core.Models;
-using Core.Models.Enums;
 using Core.Services;
 using System.Windows;
 using System.Windows.Controls;
 using WpfClient.DTO;
 using WpfClient.Localization;
 using WpfClient.Views.Shared;
-using WpfClient.Localization;
 
 namespace WpfClient.Views.Visitors
 {
@@ -17,7 +15,7 @@ namespace WpfClient.Views.Visitors
     {
         private readonly VisitorService _visitorService;
         private readonly BookService _bookService;
-        private readonly VisitorBookService _visitorBookService;
+        private readonly WishlistService wishlistService;
         private Visitor _visitor;
 
         public UpdateVisitor(Visitor visitor)
@@ -26,7 +24,7 @@ namespace WpfClient.Views.Visitors
 
             _visitorService = new VisitorService();
             _bookService = new BookService();
-            _visitorBookService = new VisitorBookService();
+            wishlistService = new WishlistService();
             _visitor = visitor;
 
             StatusComboBox.ItemsSource =
@@ -233,7 +231,7 @@ namespace WpfClient.Views.Visitors
         {
             try
             {
-                var wishlistEntries = _visitorBookService.GetByVisitorId(_visitor.Id);
+                var wishlistEntries = wishlistService.GetByVisitorId(_visitor.Id);
 
                 var dtos = wishlistEntries
                     .Select(vb => _bookService.GetById(vb.BookId))
@@ -252,7 +250,7 @@ namespace WpfClient.Views.Visitors
         // ==================== 8.16 Dodavanje knjiga na listu zelja ==========================
         private void AddToWishlist_Click(object sender, RoutedEventArgs e)
         {
-            var dialog = new AddBookToWishlist(_visitor.Id, _bookService, _visitorBookService)
+            var dialog = new AddBookToWishlist(_visitor.Id, _bookService, wishlistService)
             {
                 Owner = this
             };
@@ -281,7 +279,7 @@ namespace WpfClient.Views.Visitors
 
             if (confirm.ShowDialog() != true) return;
 
-            _visitorBookService.RemoveBookFromWishlist(_visitor.Id, selected.Id);
+            wishlistService.RemoveBookFromWishlist(_visitor.Id, selected.Id);
             LoadWishlist();
         }
 
@@ -297,7 +295,7 @@ namespace WpfClient.Views.Visitors
             var book = _bookService.GetById(selected.Id);
             if (book == null) return;
 
-            var dialog = new RecordPurchase(_visitor.Id, book, _visitorService, _visitorBookService)
+            var dialog = new RecordPurchase(_visitor.Id, book, _visitorService, wishlistService)
             {
                 Owner = this
             };

@@ -23,16 +23,16 @@ namespace WpfClient.Views.Visitors
         private readonly int _visitorId;
         private readonly Book _book;
         private readonly VisitorService _visitorService;
-        private readonly VisitorBookService _visitorBookService;
+        private readonly WishlistService wishlistService;
 
         public RecordPurchase(int visitorId, Book book,
-            VisitorService visitorService, VisitorBookService visitorBookService)
+            VisitorService visitorService, WishlistService wishlistService)
         {
             InitializeComponent();
             _visitorId = visitorId;
             _book = book;
             _visitorService = visitorService;
-            _visitorBookService = visitorBookService;
+            this.wishlistService = wishlistService;
 
             // ISBN i naziv su readonly - programski upisani, ne mogu se menjati §8.18
             ISBNTextBox.Text = book.ISBN;
@@ -69,7 +69,7 @@ namespace WpfClient.Views.Visitors
                 }
 
                 // Ukloni sa liste zelja 8.18
-                _visitorBookService.RemoveBookFromWishlist(_visitorId, _book.Id);
+                wishlistService.RemoveBookFromWishlist(_visitorId, _book.Id);
 
                 DialogResult = true;
                 Close();
