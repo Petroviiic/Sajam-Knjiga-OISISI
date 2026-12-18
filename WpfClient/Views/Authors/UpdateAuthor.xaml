@@ -1,0 +1,199 @@
+﻿<Window x:Class="WpfClient.Views.Authors.UpdateAuthor"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:loc="clr-namespace:WpfClient.Localization"
+        xmlns:local="clr-namespace:WpfClient.Views.Authors"
+        mc:Ignorable="d"
+        WindowStartupLocation="CenterOwner"
+        Title="{loc:Loc UpdateAuthor_Title}"
+        Height="520"
+        Width="560">
+
+    <TabControl x:Name="tabs"
+                SelectionChanged="CheckTab">
+
+        <!-- INFORMACIJE -->
+        <TabItem Header="{loc:Loc UpdateAuthor_Tab_Info}"
+                 x:Name="Information">
+
+            <Grid Margin="10">
+                <Grid.RowDefinitions>
+                    <RowDefinition Height="Auto"/>
+                    <RowDefinition Height="Auto"/>
+                    <RowDefinition Height="Auto"/>
+                    <RowDefinition Height="Auto"/>
+                    <RowDefinition Height="Auto"/>
+                    <RowDefinition Height="Auto"/>
+                    <RowDefinition Height="Auto"/>
+                    <RowDefinition Height="Auto"/>
+                    <RowDefinition Height="*"/>
+                    <RowDefinition Height="Auto"/>
+                </Grid.RowDefinitions>
+
+                <Grid.ColumnDefinitions>
+                    <ColumnDefinition Width="160"/>
+                    <ColumnDefinition Width="*"/>
+                </Grid.ColumnDefinitions>
+
+                <!-- Labels -->
+                <TextBlock Grid.Row="0" Grid.Column="0"
+                           Margin="0,5"
+                           FontWeight="SemiBold"
+                           Foreground="{StaticResource PurpleBrush}"
+                           Text="{loc:Loc Author_IdCardNumber_Required}"/>
+
+                <TextBlock Grid.Row="1" Grid.Column="0"
+                           Margin="0,5"
+                           FontWeight="SemiBold"
+                           Foreground="{StaticResource PurpleBrush}"
+                           Text="{loc:Loc Common_FirstName_Required}"/>
+
+                <TextBlock Grid.Row="2" Grid.Column="0"
+                           Margin="0,5"
+                           FontWeight="SemiBold"
+                           Foreground="{StaticResource PurpleBrush}"
+                           Text="{loc:Loc Common_LastName_Required}"/>
+
+                <TextBlock Grid.Row="3" Grid.Column="0"
+                           Margin="0,5"
+                           FontWeight="SemiBold"
+                           Foreground="{StaticResource PurpleBrush}"
+                           Text="{loc:Loc Author_BirthDate_Required}"/>
+
+                <TextBlock Grid.Row="4" Grid.Column="0"
+                           Margin="0,5"
+                           FontWeight="SemiBold"
+                           Foreground="{StaticResource PurpleBrush}"
+                           Text="{loc:Loc Common_Phone_Required}"/>
+
+                <TextBlock Grid.Row="5" Grid.Column="0"
+                           Margin="0,5"
+                           FontWeight="SemiBold"
+                           Foreground="{StaticResource PurpleBrush}"
+                           Text="{loc:Loc Common_Email_Required}"/>
+
+                <TextBlock Grid.Row="6" Grid.Column="0"
+                           Margin="0,5"
+                           FontWeight="SemiBold"
+                           Foreground="{StaticResource PurpleBrush}"
+                           Text="{loc:Loc Author_YearsOfExperience_Required}"/>
+
+                <TextBlock Grid.Row="7" Grid.Column="0"
+                           Margin="0,5"
+                           FontWeight="SemiBold"
+                           Foreground="{StaticResource PurpleBrush}"
+                           Text="{loc:Loc Common_Address_Required}"/>
+
+                <!-- Inputs -->
+                <TextBox Grid.Row="0" Grid.Column="1" Margin="0,5"
+                         x:Name="IdCardNumberTextBox"/>
+
+                <TextBox Grid.Row="1" Grid.Column="1" Margin="0,5"
+                         x:Name="FirstNameTextBox"/>
+
+                <TextBox Grid.Row="2" Grid.Column="1" Margin="0,5"
+                         x:Name="LastNameTextBox"/>
+
+                <DatePicker Grid.Row="3" Grid.Column="1" Margin="0,5"
+                            x:Name="DateOfBirthPicker"/>
+
+                <TextBox Grid.Row="4" Grid.Column="1" Margin="0,5"
+                         x:Name="PhoneTextBox"/>
+
+                <TextBox Grid.Row="5" Grid.Column="1" Margin="0,5"
+                         x:Name="EmailTextBox"/>
+
+                <TextBox Grid.Row="6" Grid.Column="1" Margin="0,5"
+                         x:Name="YearsOfExperienceTextBox"/>
+
+                <TextBox Grid.Row="7" Grid.Column="1" Margin="0,5"
+                         x:Name="AddressTextBox"/>
+
+                <!-- Buttons -->
+                <StackPanel Grid.Column="1" Grid.Row="9"
+                            Orientation="Horizontal"
+                            HorizontalAlignment="Right"
+                            Margin="0,10,0,0">
+
+                    <Button Content="{loc:Loc Common_Cancel}"
+                            Width="90"
+                            Margin="5"
+                            Click="CancelClick"
+                            x:Name="CancelButton"/>
+
+                    <Button Content="{loc:Loc Common_Confirm}"
+                            Width="90"
+                            Margin="5"
+                            Click="ConfirmClick"
+                            x:Name="ConfirmButton"
+                            Style="{StaticResource ConfirmButtonStyle}"/>
+
+                </StackPanel>
+            </Grid>
+        </TabItem>
+
+        <!-- KNJIGE -->
+        <TabItem Header="{loc:Loc UpdateAuthor_Tab_Books}"
+                 x:Name="Books">
+
+            <Grid Margin="10">
+
+                <Grid.RowDefinitions>
+                    <RowDefinition Height="Auto"/>
+                    <RowDefinition Height="*"/>
+                </Grid.RowDefinitions>
+
+                <StackPanel Grid.Row="0"
+                            Orientation="Horizontal"
+                            Margin="0,0,0,5">
+
+                    <Button Content="{loc:Loc UpdateAuthor_AddBook}"
+                            Padding="8,4"
+                            Margin="0,0,5,0"
+                            Click="AddBook_Click"
+                            Style="{StaticResource AddButtonStyle}"/>
+
+                    <Button Content="{loc:Loc UpdateAuthor_RemoveBook}"
+                            Padding="8,4"
+                            Click="RemoveBook_Click"
+                            Style="{StaticResource DeleteButtonStyle}"/>
+
+                </StackPanel>
+
+                <DataGrid x:Name="booksGrid"
+                          Grid.Row="1"
+                          AutoGenerateColumns="False"
+                          IsReadOnly="True"
+                          SelectionMode="Single"
+                          CanUserResizeRows="False">
+
+                    <DataGrid.Columns>
+
+                        <DataGridTextColumn Header="{loc:Loc Books_ISBN}"
+                                            Binding="{Binding ISBN}"
+                                            Width="*"/>
+
+                        <DataGridTextColumn Header="{loc:Loc Books_Title}"
+                                            Binding="{Binding Title}"
+                                            Width="2*"/>
+
+                        <DataGridTextColumn Header="{loc:Loc Books_Year}"
+                                            Binding="{Binding YearPublished}"
+                                            Width="80"/>
+
+                        <DataGridTextColumn Header="{loc:Loc Books_Genre}"
+                                            Binding="{Binding Genre}"
+                                            Width="*"/>
+
+                    </DataGrid.Columns>
+
+                </DataGrid>
+
+            </Grid>
+
+        </TabItem>
+
+    </TabControl>
+</Window>

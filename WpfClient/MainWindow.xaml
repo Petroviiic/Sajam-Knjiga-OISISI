@@ -126,108 +126,178 @@
                 </StackPanel>
             </DockPanel>
             
-             <StatusBar DockPanel.Dock="Bottom" Height="30">
-     <StatusBarItem>
-         <TextBlock Text="{loc:Loc MainWindow_Title}" Width="100" TextAlignment="Center" />
-     </StatusBarItem>
-     <Separator/>
-     <StatusBarItem>
-         <TextBlock x:Name="currentTabTextBlock" Text="{loc:Loc Tab_Visitors}" Width="90" TextAlignment="Center"></TextBlock>
-     </StatusBarItem>
-     <Separator/>
-     <StatusBarItem HorizontalAlignment="Right">
-         <TextBlock x:Name="dateTextBlock" Width="100" TextAlignment="Center"></TextBlock>
-     </StatusBarItem>
-     <StatusBarItem HorizontalAlignment="Right">
-         <TextBlock x:Name="clockTextBlock" Width="90" TextAlignment="Center"></TextBlock>
-     </StatusBarItem>
- </StatusBar>
+            <TabControl x:Name="MainTabControl"
+            SelectionChanged="MainTabControl_SelectionChanged">
+    <TabItem x:Name="VisitorsTab">
+        <TabItem.Header>
+            <StackPanel Orientation="Horizontal">
+                <TextBlock Text="👥" Margin="0,0,6,0" FontFamily="Segoe UI Emoji"/>
+                <TextBlock Text="{loc:Loc Tab_Visitors}"/>
+            </StackPanel>
+        </TabItem.Header>
+        <Grid Margin="10">
+            <Grid.RowDefinitions>
+                <RowDefinition Height="Auto"/>
+                <RowDefinition Height="*"/>
+                <RowDefinition Height="Auto"/>
+            </Grid.RowDefinitions>
 
- <TabControl x:Name="MainTabControl"
-             SelectionChanged="MainTabControl_SelectionChanged">
-     <TabItem x:Name="VisitorsTab">
-         <TabItem.Header>
-             <StackPanel Orientation="Horizontal">
-                 <TextBlock Text="👥" Margin="0,0,6,0" FontFamily="Segoe UI Emoji"/>
-                 <TextBlock Text="{loc:Loc Tab_Visitors}"/>
-             </StackPanel>
-         </TabItem.Header>
-         <Grid Margin="10">
-             <Grid.RowDefinitions>
-                 <RowDefinition Height="Auto"/>
-                 <RowDefinition Height="*"/>
-                 <RowDefinition Height="Auto"/>
-             </Grid.RowDefinitions>
+            <DataGrid Grid.Row="0"
+  Grid.RowSpan="2"
+  AutoGenerateColumns="False"
+  x:Name="VisitorsGrid"
+  ItemsSource="{Binding Visitors, UpdateSourceTrigger=PropertyChanged}"
+  SelectedItem="{Binding SelectedVisitor, UpdateSourceTrigger=PropertyChanged}"
+  SelectionMode="Single"
+  CanUserSortColumns="True"
+  ColumnHeaderStyle="{StaticResource SortableDataGridColumnHeaderStyle}"
+  Sorting="Grid_Sorting"
+  IsReadOnly="True">
 
-             <DataGrid Grid.Row="0"
-   Grid.RowSpan="2"
-   AutoGenerateColumns="False"
-   x:Name="VisitorsGrid"
-   ItemsSource="{Binding Visitors, UpdateSourceTrigger=PropertyChanged}"
-   SelectedItem="{Binding SelectedVisitor, UpdateSourceTrigger=PropertyChanged}"
-   SelectionMode="Single"
-   CanUserSortColumns="True"
-   ColumnHeaderStyle="{StaticResource SortableDataGridColumnHeaderStyle}"
-   Sorting="Grid_Sorting"
-   IsReadOnly="True">
+                <DataGrid.Columns>
+                    <DataGridTextColumn Header="{loc:Loc Visitors_Col_CardNumber}" SortMemberPath="MembershipCardNumber" Binding="{Binding MembershipCardNumber}" Width="*" />
+                    <DataGridTextColumn Header="{loc:Loc Common_Col_FirstName}" SortMemberPath="FirstName" Binding="{Binding FirstName}" Width="*" />
+                    <DataGridTextColumn Header="{loc:Loc Common_Col_LastName}" SortMemberPath="LastName" Binding="{Binding LastName}" Width="*" />
+                    <DataGridTextColumn Header="{loc:Loc Visitors_Col_Address}" SortMemberPath="Address" Binding="{Binding Address}" Width="2*" />
+                    <DataGridTextColumn Header="{loc:Loc Visitors_Col_MembershipYear}" SortMemberPath="MembershipYear" Binding="{Binding MembershipYear}" Width="*" />
+                    <DataGridTemplateColumn Header="{loc:Loc Visitors_Col_Status}" SortMemberPath="Status" Width="*">
+                        <DataGridTemplateColumn.CellTemplate>
+                            <DataTemplate>
+                                <Border HorizontalAlignment="Left" VerticalAlignment="Center">
+                                    <Border.Style>
+                                        <Style TargetType="Border">
+                                            <Setter Property="Background" Value="{StaticResource VeryLightGreenBrush}"/>
+                                            <Setter Property="CornerRadius" Value="6"/>
+                                            <Setter Property="Padding" Value="6,1"/>
+                                            <Style.Triggers>
+                                                <DataTrigger Binding="{Binding Status}" Value="VIP">
+                                                    <Setter Property="Background" Value="{StaticResource PurpleBrush}"/>
+                                                </DataTrigger>
+                                            </Style.Triggers>
+                                        </Style>
+                                    </Border.Style>
+                                    <TextBlock Text="{Binding Status}" FontWeight="SemiBold" FontSize="12">
+                                        <TextBlock.Style>
+                                            <Style TargetType="TextBlock">
+                                                <Setter Property="Foreground" Value="{StaticResource PrimaryGreenBrush}"/>
+                                                <Style.Triggers>
+                                                    <DataTrigger Binding="{Binding Status}" Value="VIP">
+                                                        <Setter Property="Foreground" Value="White"/>
+                                                    </DataTrigger>
+                                                </Style.Triggers>
+                                            </Style>
+                                        </TextBlock.Style>
+                                    </TextBlock>
+                                </Border>
+                            </DataTemplate>
+                        </DataGridTemplateColumn.CellTemplate>
+                    </DataGridTemplateColumn>
+                    <DataGridTemplateColumn Header="{loc:Loc Visitors_Col_AverageRating}" SortMemberPath="AverageRating" Width="*">
+                        <DataGridTemplateColumn.CellTemplate>
+                            <DataTemplate>
+                                <TextBlock>
+                                    <Run Text="★ " Foreground="{StaticResource PurpleBrush}"/>
+                                    <Run Text="{Binding AverageRating, StringFormat={}{0:F1}}"/>
+                                </TextBlock>
+                            </DataTemplate>
+                        </DataGridTemplateColumn.CellTemplate>
+                    </DataGridTemplateColumn>
+                </DataGrid.Columns>
+            </DataGrid>
+            <StackPanel Grid.Row="2" Orientation="Horizontal" HorizontalAlignment="Right" Margin="0,8,0,0">
+                <Button x:Name="VisitorsPrevButton" Content="{loc:Loc Paging_Previous}" Width="110" Margin="4" Click="PreviousPage_Click"/>
+                <TextBlock x:Name="VisitorsPageText" Width="110" TextAlignment="Center" VerticalAlignment="Center"/>
+                <Button x:Name="VisitorsNextButton" Content="{loc:Loc Paging_Next}" Width="110" Margin="4" Click="NextPage_Click" Style="{StaticResource AddButtonStyle}"/>
+            </StackPanel>
+        </Grid>
+    </TabItem>
 
-                 <DataGrid.Columns>
-                     <DataGridTextColumn Header="{loc:Loc Visitors_Col_CardNumber}" SortMemberPath="MembershipCardNumber" Binding="{Binding MembershipCardNumber}" Width="*" />
-                     <DataGridTextColumn Header="{loc:Loc Common_Col_FirstName}" SortMemberPath="FirstName" Binding="{Binding FirstName}" Width="*" />
-                     <DataGridTextColumn Header="{loc:Loc Common_Col_LastName}" SortMemberPath="LastName" Binding="{Binding LastName}" Width="*" />
-                     <DataGridTextColumn Header="{loc:Loc Visitors_Col_Address}" SortMemberPath="Address" Binding="{Binding Address}" Width="2*" />
-                     <DataGridTextColumn Header="{loc:Loc Visitors_Col_MembershipYear}" SortMemberPath="MembershipYear" Binding="{Binding MembershipYear}" Width="*" />
-                     <DataGridTemplateColumn Header="{loc:Loc Visitors_Col_Status}" SortMemberPath="Status" Width="*">
-                         <DataGridTemplateColumn.CellTemplate>
-                             <DataTemplate>
-                                 <Border HorizontalAlignment="Left" VerticalAlignment="Center">
-                                     <Border.Style>
-                                         <Style TargetType="Border">
-                                             <Setter Property="Background" Value="{StaticResource VeryLightGreenBrush}"/>
-                                             <Setter Property="CornerRadius" Value="6"/>
-                                             <Setter Property="Padding" Value="6,1"/>
-                                             <Style.Triggers>
-                                                 <DataTrigger Binding="{Binding Status}" Value="VIP">
-                                                     <Setter Property="Background" Value="{StaticResource PurpleBrush}"/>
-                                                 </DataTrigger>
-                                             </Style.Triggers>
-                                         </Style>
-                                     </Border.Style>
-                                     <TextBlock Text="{Binding Status}" FontWeight="SemiBold" FontSize="12">
-                                         <TextBlock.Style>
-                                             <Style TargetType="TextBlock">
-                                                 <Setter Property="Foreground" Value="{StaticResource PrimaryGreenBrush}"/>
-                                                 <Style.Triggers>
-                                                     <DataTrigger Binding="{Binding Status}" Value="VIP">
-                                                         <Setter Property="Foreground" Value="White"/>
-                                                     </DataTrigger>
-                                                 </Style.Triggers>
-                                             </Style>
-                                         </TextBlock.Style>
-                                     </TextBlock>
-                                 </Border>
-                             </DataTemplate>
-                         </DataGridTemplateColumn.CellTemplate>
-                     </DataGridTemplateColumn>
-                     <DataGridTemplateColumn Header="{loc:Loc Visitors_Col_AverageRating}" SortMemberPath="AverageRating" Width="*">
-                         <DataGridTemplateColumn.CellTemplate>
-                             <DataTemplate>
-                                 <TextBlock>
-                                     <Run Text="★ " Foreground="{StaticResource PurpleBrush}"/>
-                                     <Run Text="{Binding AverageRating, StringFormat={}{0:F1}}"/>
-                                 </TextBlock>
-                             </DataTemplate>
-                         </DataGridTemplateColumn.CellTemplate>
-                     </DataGridTemplateColumn>
-                 </DataGrid.Columns>
-             </DataGrid>
-             <StackPanel Grid.Row="2" Orientation="Horizontal" HorizontalAlignment="Right" Margin="0,8,0,0">
-                 <Button x:Name="VisitorsPrevButton" Content="{loc:Loc Paging_Previous}" Width="110" Margin="4" Click="PreviousPage_Click"/>
-                 <TextBlock x:Name="VisitorsPageText" Width="110" TextAlignment="Center" VerticalAlignment="Center"/>
-                 <Button x:Name="VisitorsNextButton" Content="{loc:Loc Paging_Next}" Width="110" Margin="4" Click="NextPage_Click" Style="{StaticResource AddButtonStyle}"/>
-             </StackPanel>
-         </Grid>
-     </TabItem>
+    <TabItem x:Name="AuthorsTab">
+        <TabItem.Header>
+            <StackPanel Orientation="Horizontal">
+                <TextBlock Text="✒" Margin="0,0,6,0" FontFamily="Segoe UI Symbol"/>
+                <TextBlock Text="{loc:Loc Tab_Authors}"/>
+            </StackPanel>
+        </TabItem.Header>
+        <Grid Margin="10">
+            <Grid.RowDefinitions>
+                <RowDefinition Height="Auto"/>
+                <RowDefinition Height="*"/>
+                <RowDefinition Height="Auto"/>
+            </Grid.RowDefinitions>
+
+            <DataGrid Grid.Row="0"
+  Grid.RowSpan="2"
+  AutoGenerateColumns="False"
+  x:Name="AuthorsGrid"
+  ItemsSource="{Binding Authors, UpdateSourceTrigger=PropertyChanged}"
+  SelectedItem="{Binding SelectedAuthor, UpdateSourceTrigger=PropertyChanged}"
+  SelectionMode="Single"
+  CanUserSortColumns="True"
+  ColumnHeaderStyle="{StaticResource SortableDataGridColumnHeaderStyle}"
+  Sorting="Grid_Sorting"
+  IsReadOnly="True"
+  Grid.ColumnSpan="2">
+
+                <DataGrid.Columns>
+                    <DataGridTextColumn Header="{loc:Loc Common_Col_FirstName}" SortMemberPath="FirstName" Binding="{Binding FirstName}" Width="*" />
+                    <DataGridTextColumn Header="{loc:Loc Common_Col_LastName}" SortMemberPath="LastName" Binding="{Binding LastName}" Width="*" />
+                    <DataGridTextColumn Header="{loc:Loc Authors_Col_DateOfBirth}" SortMemberPath="DateOfBirth" Binding="{Binding DateOfBirth, StringFormat={}{0:dd.MM.yyyy}}" Width="2*" />
+                    <DataGridTextColumn Header="{loc:Loc Authors_Col_IdCardNumber}" SortMemberPath="IdCardNumber" Binding="{Binding IdCardNumber}" Width="*" />
+                    <DataGridTextColumn Header="{loc:Loc Common_Col_Email}" SortMemberPath="Email" Binding="{Binding Email}" Width="2*" />
+                </DataGrid.Columns>
+            </DataGrid>
+            <StackPanel Grid.Row="2" Orientation="Horizontal" HorizontalAlignment="Right" Margin="0,8,0,0">
+                <Button x:Name="AuthorsPrevButton" Content="{loc:Loc Paging_Previous}" Width="110" Margin="4" Click="PreviousPage_Click"/>
+                <TextBlock x:Name="AuthorsPageText" Width="110" TextAlignment="Center" VerticalAlignment="Center"/>
+                <Button x:Name="AuthorsNextButton" Content="{loc:Loc Paging_Next}" Width="110" Margin="4" Click="NextPage_Click" Style="{StaticResource AddButtonStyle}"/>
+            </StackPanel>
+        </Grid>
+    </TabItem>
+
+    <TabItem x:Name="BooksTab">
+        <TabItem.Header>
+            <StackPanel Orientation="Horizontal">
+                <TextBlock Text="📚" Margin="0,0,6,0" FontFamily="Segoe UI Emoji"/>
+                <TextBlock Text="{loc:Loc Tab_Books}"/>
+            </StackPanel>
+        </TabItem.Header>
+        <Grid Margin="10">
+            <Grid.RowDefinitions>
+                <RowDefinition Height="Auto"/>
+                <RowDefinition Height="*"/>
+                <RowDefinition Height="Auto"/>
+            </Grid.RowDefinitions>
+
+            <DataGrid Grid.Row="0"
+  Grid.RowSpan="2"
+  AutoGenerateColumns="False"
+  x:Name="BooksGrid"
+  ItemsSource="{Binding Books, UpdateSourceTrigger=PropertyChanged}"
+  SelectedItem="{Binding SelectedBook, UpdateSourceTrigger=PropertyChanged}"
+  SelectionMode="Single"
+  CanUserSortColumns="True"
+  ColumnHeaderStyle="{StaticResource SortableDataGridColumnHeaderStyle}"
+  Sorting="Grid_Sorting"
+  IsReadOnly="True">
+
+                <DataGrid.Columns>
+                    <DataGridTextColumn Header="{loc:Loc Books_Col_Title}" SortMemberPath="Title" Binding="{Binding Title}" Width="2*" />
+                    <DataGridTextColumn Header="{loc:Loc Books_Col_ISBN}" SortMemberPath="ISBN" Binding="{Binding ISBN}" Width="*" />
+                    <DataGridTextColumn Header="{loc:Loc Books_Col_Price}" SortMemberPath="Price" Binding="{Binding Price}" Width="*" />
+                    <DataGridTextColumn Header="{loc:Loc Books_Col_YearPublished}" SortMemberPath="YearPublished" Binding="{Binding YearPublished}" Width="*" />
+                    <DataGridTextColumn Header="{loc:Loc Books_Col_Genre}" SortMemberPath="Genre" Binding="{Binding Genre}" Width="*" />
+                </DataGrid.Columns>
+            </DataGrid>
+            <StackPanel Grid.Row="2" Orientation="Horizontal" HorizontalAlignment="Right" Margin="0,8,0,0">
+                <Button x:Name="BooksPrevButton" Content="{loc:Loc Paging_Previous}" Width="110" Margin="4" Click="PreviousPage_Click"/>
+                <TextBlock x:Name="BooksPageText" Width="110" TextAlignment="Center" VerticalAlignment="Center"/>
+                <Button x:Name="BooksNextButton" Content="{loc:Loc Paging_Next}" Width="110" Margin="4" Click="NextPage_Click" Style="{StaticResource AddButtonStyle}"/>
+            </StackPanel>
+        </Grid>
+    </TabItem>
+
+</TabControl>
         </DockPanel>
     </Grid>
 </Window>

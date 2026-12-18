@@ -22,7 +22,7 @@
 
   <ItemGroup>
     <EmbeddedResource Update="Resources\Strings.en.resx">
-      <Generator>PublicResxFileCodeGenerator</Generator>
+      <Generator></Generator>
     </EmbeddedResource>
     <EmbeddedResource Update="Resources\Strings.resx">
       <Generator>PublicResXFileCodeGenerator</Generator>

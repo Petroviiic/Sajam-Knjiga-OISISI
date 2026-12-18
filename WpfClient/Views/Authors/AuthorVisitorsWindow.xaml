@@ -1,0 +1,97 @@
+﻿<Window x:Class="WpfClient.Views.Authors.AuthorVisitorsWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:loc="clr-namespace:WpfClient.Localization"
+        Title="{loc:Loc AuthorVisitors_Title}"
+        Width="950"
+        Height="550"
+        WindowStartupLocation="CenterOwner">
+
+    <DockPanel Background="{StaticResource PaperBrush}">
+
+        <!-- Naslov -->
+        <Border DockPanel.Dock="Top"
+                Background="{StaticResource ParchmentBrush}"
+                Padding="14">
+
+            <StackPanel Orientation="Horizontal">
+                <TextBlock Text="👥"
+                           FontFamily="Segoe UI Emoji"
+                           FontSize="20"
+                           Margin="0,0,8,0"/>
+
+                <TextBlock Text="{loc:Loc AuthorVisitors_Header}"
+                           FontSize="18"
+                           FontWeight="SemiBold"/>
+            </StackPanel>
+
+        </Border>
+
+        <!-- Toolbar -->
+        <Border DockPanel.Dock="Top"
+                Background="{StaticResource ParchmentBrush}"
+                Padding="10">
+
+            <StackPanel Orientation="Horizontal">
+
+                <TextBlock Text="{loc:Loc Common_Search_Label}"
+                           VerticalAlignment="Center"
+                           Margin="0,0,8,0"/>
+
+                <TextBox x:Name="SearchBox"
+                         Width="260"/>
+
+                <Button Width="38"
+                        Height="34"
+                        Margin="8,0,0,0"
+                        Padding="4"
+                        ToolTip="{loc:Loc Common_Search_Tooltip}"
+                        Click="SearchButton_Click">
+
+                    <Image Source="/Resources/search.png"
+                           Width="18"/>
+                </Button>
+
+            </StackPanel>
+
+        </Border>
+
+        <!-- Tabela -->
+        <Grid Margin="10">
+
+            <DataGrid x:Name="VisitorsGrid"
+                      AutoGenerateColumns="False"
+                      IsReadOnly="True"
+                      ColumnHeaderStyle="{StaticResource SortableDataGridColumnHeaderStyle}">
+
+                <DataGrid.Columns>
+
+                    <DataGridTextColumn Header="{loc:Loc Visitors_Col_MembershipCardNumber}"
+                                        Binding="{Binding MembershipCardNumber}"
+                                        Width="2*"/>
+
+                    <DataGridTextColumn Header="{loc:Loc Common_Col_FirstName}"
+                                        Binding="{Binding FirstName}"
+                                        Width="*"/>
+
+                    <DataGridTextColumn Header="{loc:Loc Common_Col_LastName}"
+                                        Binding="{Binding LastName}"
+                                        Width="*"/>
+
+                    <DataGridTextColumn Header="{loc:Loc Visitors_Col_Status}"
+                                        Binding="{Binding Status}"
+                                        Width="*"/>
+
+                    <DataGridTextColumn Header="{loc:Loc Visitors_Col_Address}"
+                                        Binding="{Binding Address}"
+                                        Width="2*"/>
+
+                </DataGrid.Columns>
+
+            </DataGrid>
+
+        </Grid>
+
+    </DockPanel>
+
+</Window>

@@ -15,6 +15,40 @@ namespace Core.Models
         public string City { get; set; } = string.Empty;
         public string Country { get; set; } = string.Empty;
 
+        public string FullAddress
+        {
+            get => $"{StreetName} {Number}, {City}";
+            set
+            {
+                if (string.IsNullOrWhiteSpace(value)) return;
+
+                var parts = value.Split(',');
+                if (parts.Length >= 2)
+                {
+                    var streetParts = parts[0].Trim().Split(' ');
+                    if (streetParts.Length >= 2)
+                    {
+                        StreetName = string.Join(" ", streetParts.Take(streetParts.Length - 1));
+
+                        if (int.TryParse(streetParts.Last(), out int parsedNumber))
+                        {
+                            Number = parsedNumber;
+                        }
+                    }
+                    else
+                    {
+                        StreetName = parts[0].Trim();
+                        Number = 0;
+                    }
+
+                    City = parts[1].Trim();
+                }
+                else
+                {
+                    StreetName = value;
+                }
+            }
+        }
         public Address()
         {
 
