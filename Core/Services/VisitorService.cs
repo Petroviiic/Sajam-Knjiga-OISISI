@@ -315,7 +315,7 @@ namespace Core.Services
             Purchase? purchase = purchaseDAO.GetById(purchaseId);
             if (purchase == null) return false;
 
-            int bookId = purchase.BookId;
+            int bookId = purchase.BookId; 
 
             purchaseDAO.Remove(purchaseId);
             RecalculateAverageAndStatus(visitorId);

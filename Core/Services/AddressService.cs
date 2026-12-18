@@ -45,7 +45,7 @@ namespace Core.Services
         private void validate(Address address)
         {
             if (string.IsNullOrWhiteSpace(address.StreetName))
-                throw new Exception("Ime ulice je obavezno.");
+                throw new Exception("Ime ulice je obavezno."); 
 
             if (string.IsNullOrWhiteSpace(address.City))
                 throw new Exception("Grad je obavezan.");
