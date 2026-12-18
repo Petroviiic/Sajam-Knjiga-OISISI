@@ -184,12 +184,12 @@
                                         <Border HorizontalAlignment="Left" VerticalAlignment="Center">
                                             <Border.Style>
                                                 <Style TargetType="Border">
-                                                    <Setter Property="Background" Value="{StaticResource VeryLightGreenBrush}"/>
+                                                    <Setter Property="Background" Value="{StaticResource VerySageBrush}"/>
                                                     <Setter Property="CornerRadius" Value="6"/>
                                                     <Setter Property="Padding" Value="6,1"/>
                                                     <Style.Triggers>
                                                         <DataTrigger Binding="{Binding Status}" Value="VIP">
-                                                            <Setter Property="Background" Value="{StaticResource PurpleBrush}"/>
+                                                            <Setter Property="Background" Value="{StaticResource AmberBrush}"/>
                                                         </DataTrigger>
                                                     </Style.Triggers>
                                                 </Style>
@@ -197,7 +197,7 @@
                                             <TextBlock Text="{Binding Status}" FontWeight="SemiBold" FontSize="12">
                                                 <TextBlock.Style>
                                                     <Style TargetType="TextBlock">
-                                                        <Setter Property="Foreground" Value="{StaticResource PrimaryGreenBrush}"/>
+                                                        <Setter Property="Foreground" Value="{StaticResource PrimaryTealBrush}"/>
                                                         <Style.Triggers>
                                                             <DataTrigger Binding="{Binding Status}" Value="VIP">
                                                                 <Setter Property="Foreground" Value="White"/>
@@ -214,7 +214,7 @@
                                 <DataGridTemplateColumn.CellTemplate>
                                     <DataTemplate>
                                         <TextBlock>
-                                            <Run Text="★ " Foreground="{StaticResource PurpleBrush}"/>
+                                            <Run Text="★ " Foreground="{StaticResource AmberBrush}"/>
                                             <Run Text="{Binding AverageRating, StringFormat={}{0:F1}}"/>
                                         </TextBlock>
                                     </DataTemplate>

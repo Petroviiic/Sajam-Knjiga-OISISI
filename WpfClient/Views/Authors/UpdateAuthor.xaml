@@ -41,49 +41,49 @@
                 <TextBlock Grid.Row="0" Grid.Column="0"
                            Margin="0,5"
                            FontWeight="SemiBold"
-                           Foreground="{StaticResource PurpleBrush}"
+                           Foreground="{StaticResource AmberBrush}"
                            Text="{loc:Loc Author_IdCardNumber_Required}"/>
 
                 <TextBlock Grid.Row="1" Grid.Column="0"
                            Margin="0,5"
                            FontWeight="SemiBold"
-                           Foreground="{StaticResource PurpleBrush}"
+                           Foreground="{StaticResource AmberBrush}"
                            Text="{loc:Loc Common_FirstName_Required}"/>
 
                 <TextBlock Grid.Row="2" Grid.Column="0"
                            Margin="0,5"
                            FontWeight="SemiBold"
-                           Foreground="{StaticResource PurpleBrush}"
+                           Foreground="{StaticResource AmberBrush}"
                            Text="{loc:Loc Common_LastName_Required}"/>
 
                 <TextBlock Grid.Row="3" Grid.Column="0"
                            Margin="0,5"
                            FontWeight="SemiBold"
-                           Foreground="{StaticResource PurpleBrush}"
+                           Foreground="{StaticResource AmberBrush}"
                            Text="{loc:Loc Author_BirthDate_Required}"/>
 
                 <TextBlock Grid.Row="4" Grid.Column="0"
                            Margin="0,5"
                            FontWeight="SemiBold"
-                           Foreground="{StaticResource PurpleBrush}"
+                           Foreground="{StaticResource AmberBrush}"
                            Text="{loc:Loc Common_Phone_Required}"/>
 
                 <TextBlock Grid.Row="5" Grid.Column="0"
                            Margin="0,5"
                            FontWeight="SemiBold"
-                           Foreground="{StaticResource PurpleBrush}"
+                           Foreground="{StaticResource AmberBrush}"
                            Text="{loc:Loc Common_Email_Required}"/>
 
                 <TextBlock Grid.Row="6" Grid.Column="0"
                            Margin="0,5"
                            FontWeight="SemiBold"
-                           Foreground="{StaticResource PurpleBrush}"
+                           Foreground="{StaticResource AmberBrush}"
                            Text="{loc:Loc Author_YearsOfExperience_Required}"/>
 
                 <TextBlock Grid.Row="7" Grid.Column="0"
                            Margin="0,5"
                            FontWeight="SemiBold"
-                           Foreground="{StaticResource PurpleBrush}"
+                           Foreground="{StaticResource AmberBrush}"
                            Text="{loc:Loc Common_Address_Required}"/>
 
                 <!-- Inputs -->
