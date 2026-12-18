@@ -5,9 +5,9 @@ using System.Windows.Markup;
 namespace WpfClient.Localization
 {
     /// <summary>
-    /// Markup extension koji omogućava kraći zapis u XAML-u:
+    /// Markup extension koji omogucava kraci zapis u XAML-u:
     ///   Text="{loc:Loc AddAuthor_FirstNameLabel}"
-    /// umesto dugačkog Binding sintaksa.
+    /// umesto dugackog Binding sintaksa.
     /// </summary>
     public class LocExtension : MarkupExtension
     {

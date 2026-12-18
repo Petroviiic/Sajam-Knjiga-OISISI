@@ -7,9 +7,9 @@ namespace WpfClient.Localization
 {
     /// <summary>
     /// Centralna klasa za lokalizaciju aplikacije.
-    /// Omogucava promenu jezika u runtime-u bez gašenja prozora:
+    /// Omogucava promenu jezika u runtime-u bez gasenja prozora:
     /// svaki XAML element koji je vezan (Binding) preko LocExtension-a
-    /// se automatski osveži kada se pozove SetLanguage.
+    /// se automatski osvezi kada se pozove SetLanguage.
     /// </summary>
     public class LocalizationManager : INotifyPropertyChanged
     {
