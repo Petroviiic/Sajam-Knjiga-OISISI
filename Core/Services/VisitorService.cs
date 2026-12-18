@@ -101,7 +101,7 @@ namespace Core.Services
         {
             var visitor = visitorDAO.GetById(id);
             if (visitor != null)
-                LoadRelations(visitor);
+                LoadRelations(visitor); 
 
             return visitor;
         }
