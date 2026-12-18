@@ -4,29 +4,35 @@
              xmlns:local="clr-namespace:WpfClient"
              StartupUri="MainWindow.xaml">
     <Application.Resources>
-        <SolidColorBrush x:Key="PaperBrush" Color="#F7F9F8"/>
-        <SolidColorBrush x:Key="ParchmentBrush" Color="#EAF2EC"/>
+        <SolidColorBrush x:Key="PaperBrush" Color="#F6F3EC"/>
+        <SolidColorBrush x:Key="ParchmentBrush" Color="#EAE4D7"/>
         <SolidColorBrush x:Key="SurfaceBrush" Color="#FFFFFF"/>
-        <SolidColorBrush x:Key="PrimaryGreenBrush" Color="#2E6B57"/>
-        <SolidColorBrush x:Key="PrimaryGreenHoverBrush" Color="#3D8067"/>
-        <SolidColorBrush x:Key="LightGreenBrush" Color="#4A8C6B"/>
-        <SolidColorBrush x:Key="LightGreenHoverBrush" Color="#5AA37D"/>
-        <SolidColorBrush x:Key="PastelGreenBrush" Color="#A8C5B0"/>
-        <SolidColorBrush x:Key="VeryLightGreenBrush" Color="#DCE9E1"/>
-        <SolidColorBrush x:Key="PurpleBrush" Color="#7E6BAE"/>
-        <SolidColorBrush x:Key="PurpleHoverBrush" Color="#947FD0"/>
-        <SolidColorBrush x:Key="LightPurpleBrush" Color="#B39DDB"/>
-        <SolidColorBrush x:Key="VeryLightPurpleBrush" Color="#DCC6E7"/>
-        <SolidColorBrush x:Key="CancelHoverBrush" Color="#F3EDF8"/>
-        <SolidColorBrush x:Key="DeleteBrush" Color="#E57373"/>
-        <SolidColorBrush x:Key="DeleteHoverBrush" Color="#EF8A8A"/>
-        <SolidColorBrush x:Key="GridHeaderBrush" Color="#EAF2EC"/>
-        <SolidColorBrush x:Key="GridSelectedBrush" Color="#DCC6E7"/>
-        <SolidColorBrush x:Key="GridHoverBrush" Color="#E9DEF6"/>
-        <SolidColorBrush x:Key="GridLineBrush" Color="#E3E6EA"/>
-        <SolidColorBrush x:Key="TextBrush" Color="#2B2D42"/>
-        <SolidColorBrush x:Key="SecondaryTextBrush" Color="#6B7280"/>
-        <SolidColorBrush x:Key="DisabledTextBrush" Color="#9CA3AF"/>
+
+        <SolidColorBrush x:Key="PrimaryTealBrush" Color="#1F4E46"/>
+        <SolidColorBrush x:Key="PrimaryTealHoverBrush" Color="#2B655B"/>
+        <SolidColorBrush x:Key="SageBrush" Color="#3E7A63"/>
+        <SolidColorBrush x:Key="SageHoverBrush" Color="#4F9278"/>
+        <SolidColorBrush x:Key="MutedSageBrush" Color="#9BB5A6"/>
+        <SolidColorBrush x:Key="SoftSageBrush" Color="#DCE7DF"/>
+        <SolidColorBrush x:Key="VerySageBrush" Color="#DCE7DF"/>
+        
+        <SolidColorBrush x:Key="AmberBrush" Color="#B4652B"/>
+        <SolidColorBrush x:Key="AmberHoverBrush" Color="#C9783B"/>
+        <SolidColorBrush x:Key="SoftAmberBrush" Color="#D9A87E"/>
+        <SolidColorBrush x:Key="PaleAmberBrush" Color="#F4E6D8"/>
+        <SolidColorBrush x:Key="HoverCreamBrush" Color="#F3EFE6"/>
+
+        <SolidColorBrush x:Key="CoralBrush" Color="#B84A4A"/>
+        <SolidColorBrush x:Key="CoralHoverBrush" Color="#CC5C5C"/>
+
+        <SolidColorBrush x:Key="GridHeaderBrush" Color="#EAE4D7"/>
+        <SolidColorBrush x:Key="GridSelectedBrush" Color="#E6EFE9"/>
+        <SolidColorBrush x:Key="GridHoverBrush" Color="#F3EFE6"/>
+        <SolidColorBrush x:Key="GridLineBrush" Color="#D8D2C5"/>
+
+        <SolidColorBrush x:Key="TextBrush" Color="#1F2421"/>
+        <SolidColorBrush x:Key="SecondaryTextBrush" Color="#5C635E"/>
+        <SolidColorBrush x:Key="DisabledTextBrush" Color="#9AA09B"/>
 
         <Style TargetType="Window">
             <Setter Property="Background" Value="{StaticResource PaperBrush}"/>
@@ -40,11 +46,11 @@
 
         <Style TargetType="TextBox">
             <Setter Property="Background" Value="{StaticResource SurfaceBrush}"/>
-            <Setter Property="BorderBrush" Value="{StaticResource VeryLightGreenBrush}"/>
+            <Setter Property="BorderBrush" Value="{StaticResource SoftSageBrush}"/>
             <Setter Property="Foreground" Value="{StaticResource TextBrush}"/>
             <Setter Property="Padding" Value="6,3"/>
             <Setter Property="MinHeight" Value="28"/>
-            <Setter Property="CaretBrush" Value="{StaticResource PurpleBrush}"/>
+            <Setter Property="CaretBrush" Value="{StaticResource AmberBrush}"/>
             <Setter Property="FocusVisualStyle" Value="{x:Null}"/>
             <Setter Property="Template">
                 <Setter.Value>
@@ -60,11 +66,11 @@
                         </Border>
                         <ControlTemplate.Triggers>
                             <Trigger Property="IsKeyboardFocused" Value="True">
-                                <Setter TargetName="Border" Property="BorderBrush" Value="{StaticResource PurpleBrush}"/>
+                                <Setter TargetName="Border" Property="BorderBrush" Value="{StaticResource AmberBrush}"/>
                                 <Setter TargetName="Border" Property="BorderThickness" Value="2"/>
                             </Trigger>
                             <Trigger Property="IsReadOnly" Value="True">
-                                <Setter TargetName="Border" Property="Background" Value="#F4F6F5"/>
+                                <Setter TargetName="Border" Property="Background" Value="#EFECE4"/>
                             </Trigger>
                             <Trigger Property="IsEnabled" Value="False">
                                 <Setter TargetName="Border" Property="Opacity" Value="0.55"/>
@@ -77,33 +83,33 @@
 
         <Style TargetType="ComboBox">
             <Setter Property="Background" Value="{StaticResource SurfaceBrush}"/>
-            <Setter Property="BorderBrush" Value="{StaticResource VeryLightGreenBrush}"/>
+            <Setter Property="BorderBrush" Value="{StaticResource SoftSageBrush}"/>
             <Setter Property="Foreground" Value="{StaticResource TextBrush}"/>
             <Setter Property="MinHeight" Value="28"/>
             <Setter Property="FocusVisualStyle" Value="{x:Null}"/>
             <Style.Triggers>
                 <Trigger Property="IsKeyboardFocusWithin" Value="True">
-                    <Setter Property="BorderBrush" Value="{StaticResource PurpleBrush}"/>
+                    <Setter Property="BorderBrush" Value="{StaticResource AmberBrush}"/>
                 </Trigger>
             </Style.Triggers>
         </Style>
 
         <Style TargetType="DatePicker">
             <Setter Property="Background" Value="{StaticResource SurfaceBrush}"/>
-            <Setter Property="BorderBrush" Value="{StaticResource VeryLightGreenBrush}"/>
+            <Setter Property="BorderBrush" Value="{StaticResource SoftSageBrush}"/>
             <Setter Property="Foreground" Value="{StaticResource TextBrush}"/>
             <Setter Property="MinHeight" Value="28"/>
             <Setter Property="FocusVisualStyle" Value="{x:Null}"/>
             <Style.Triggers>
                 <Trigger Property="IsKeyboardFocusWithin" Value="True">
-                    <Setter Property="BorderBrush" Value="{StaticResource PurpleBrush}"/>
+                    <Setter Property="BorderBrush" Value="{StaticResource AmberBrush}"/>
                 </Trigger>
             </Style.Triggers>
         </Style>
 
         <Style TargetType="ListBox">
             <Setter Property="Background" Value="{StaticResource SurfaceBrush}"/>
-            <Setter Property="BorderBrush" Value="{StaticResource VeryLightGreenBrush}"/>
+            <Setter Property="BorderBrush" Value="{StaticResource SoftSageBrush}"/>
             <Setter Property="Foreground" Value="{StaticResource TextBrush}"/>
         </Style>
 
@@ -129,7 +135,7 @@
                             </Trigger>
                             <Trigger Property="IsSelected" Value="True">
                                 <Setter TargetName="ItemBorder" Property="Background" Value="{StaticResource GridSelectedBrush}"/>
-                                <Setter TargetName="ItemBorder" Property="BorderBrush" Value="{StaticResource LightPurpleBrush}"/>
+                                <Setter TargetName="ItemBorder" Property="BorderBrush" Value="{StaticResource SoftAmberBrush}"/>
                                 <Setter Property="Foreground" Value="{StaticResource TextBrush}"/>
                             </Trigger>
                             <MultiTrigger>
@@ -137,8 +143,8 @@
                                     <Condition Property="IsSelected" Value="True"/>
                                     <Condition Property="Selector.IsSelectionActive" Value="False"/>
                                 </MultiTrigger.Conditions>
-                                <Setter TargetName="ItemBorder" Property="Background" Value="{StaticResource VeryLightPurpleBrush}"/>
-                                <Setter TargetName="ItemBorder" Property="BorderBrush" Value="{StaticResource LightPurpleBrush}"/>
+                                <Setter TargetName="ItemBorder" Property="Background" Value="{StaticResource PaleAmberBrush}"/>
+                                <Setter TargetName="ItemBorder" Property="BorderBrush" Value="{StaticResource SoftAmberBrush}"/>
                             </MultiTrigger>
                         </ControlTemplate.Triggers>
                     </ControlTemplate>
@@ -148,8 +154,8 @@
 
         <Style x:Key="LibraryButtonStyle" TargetType="Button">
             <Setter Property="Background" Value="{StaticResource SurfaceBrush}"/>
-            <Setter Property="BorderBrush" Value="{StaticResource LightPurpleBrush}"/>
-            <Setter Property="Foreground" Value="{StaticResource PurpleBrush}"/>
+            <Setter Property="BorderBrush" Value="{StaticResource SoftAmberBrush}"/>
+            <Setter Property="Foreground" Value="{StaticResource AmberBrush}"/>
             <Setter Property="Padding" Value="10,4"/>
             <Setter Property="MinHeight" Value="30"/>
             <Setter Property="Template">
@@ -169,7 +175,7 @@
                         </Border>
                         <ControlTemplate.Triggers>
                             <Trigger Property="IsMouseOver" Value="True">
-                                <Setter TargetName="Border" Property="Background" Value="{StaticResource CancelHoverBrush}"/>
+                                <Setter TargetName="Border" Property="Background" Value="{StaticResource HoverCreamBrush}"/>
                             </Trigger>
                             <Trigger Property="IsEnabled" Value="False">
                                 <Setter TargetName="Border" Property="Opacity" Value="0.55"/>
@@ -184,8 +190,8 @@
         <Style TargetType="Button" BasedOn="{StaticResource LibraryButtonStyle}"/>
 
         <Style x:Key="AddButtonStyle" TargetType="Button" BasedOn="{StaticResource LibraryButtonStyle}">
-            <Setter Property="Background" Value="{StaticResource PurpleBrush}"/>
-            <Setter Property="BorderBrush" Value="{StaticResource PurpleBrush}"/>
+            <Setter Property="Background" Value="{StaticResource AmberBrush}"/>
+            <Setter Property="BorderBrush" Value="{StaticResource AmberBrush}"/>
             <Setter Property="Foreground" Value="White"/>
             <Setter Property="Template">
                 <Setter.Value>
@@ -202,8 +208,8 @@
                         </Border>
                         <ControlTemplate.Triggers>
                             <Trigger Property="IsMouseOver" Value="True">
-                                <Setter TargetName="Border" Property="Background" Value="{StaticResource PurpleHoverBrush}"/>
-                                <Setter TargetName="Border" Property="BorderBrush" Value="{StaticResource PurpleHoverBrush}"/>
+                                <Setter TargetName="Border" Property="Background" Value="{StaticResource AmberHoverBrush}"/>
+                                <Setter TargetName="Border" Property="BorderBrush" Value="{StaticResource AmberHoverBrush}"/>
                             </Trigger>
                         </ControlTemplate.Triggers>
                     </ControlTemplate>
@@ -212,8 +218,8 @@
         </Style>
 
         <Style x:Key="EditButtonStyle" TargetType="Button" BasedOn="{StaticResource LibraryButtonStyle}">
-            <Setter Property="Background" Value="{StaticResource LightGreenBrush}"/>
-            <Setter Property="BorderBrush" Value="{StaticResource LightGreenBrush}"/>
+            <Setter Property="Background" Value="{StaticResource SageBrush}"/>
+            <Setter Property="BorderBrush" Value="{StaticResource SageBrush}"/>
             <Setter Property="Foreground" Value="White"/>
             <Setter Property="Template">
                 <Setter.Value>
@@ -230,8 +236,8 @@
                         </Border>
                         <ControlTemplate.Triggers>
                             <Trigger Property="IsMouseOver" Value="True">
-                                <Setter TargetName="Border" Property="Background" Value="{StaticResource LightGreenHoverBrush}"/>
-                                <Setter TargetName="Border" Property="BorderBrush" Value="{StaticResource LightGreenHoverBrush}"/>
+                                <Setter TargetName="Border" Property="Background" Value="{StaticResource SageHoverBrush}"/>
+                                <Setter TargetName="Border" Property="BorderBrush" Value="{StaticResource SageHoverBrush}"/>
                             </Trigger>
                         </ControlTemplate.Triggers>
                     </ControlTemplate>
@@ -240,8 +246,8 @@
         </Style>
 
         <Style x:Key="ConfirmButtonStyle" TargetType="Button" BasedOn="{StaticResource LibraryButtonStyle}">
-            <Setter Property="Background" Value="{StaticResource PrimaryGreenBrush}"/>
-            <Setter Property="BorderBrush" Value="{StaticResource PrimaryGreenBrush}"/>
+            <Setter Property="Background" Value="{StaticResource PrimaryTealBrush}"/>
+            <Setter Property="BorderBrush" Value="{StaticResource PrimaryTealBrush}"/>
             <Setter Property="Foreground" Value="White"/>
             <Setter Property="Template">
                 <Setter.Value>
@@ -258,8 +264,8 @@
                         </Border>
                         <ControlTemplate.Triggers>
                             <Trigger Property="IsMouseOver" Value="True">
-                                <Setter TargetName="Border" Property="Background" Value="{StaticResource PrimaryGreenHoverBrush}"/>
-                                <Setter TargetName="Border" Property="BorderBrush" Value="{StaticResource PrimaryGreenHoverBrush}"/>
+                                <Setter TargetName="Border" Property="Background" Value="{StaticResource PrimaryTealHoverBrush}"/>
+                                <Setter TargetName="Border" Property="BorderBrush" Value="{StaticResource PrimaryTealHoverBrush}"/>
                             </Trigger>
                         </ControlTemplate.Triggers>
                     </ControlTemplate>
@@ -268,8 +274,8 @@
         </Style>
 
         <Style x:Key="DeleteButtonStyle" TargetType="Button" BasedOn="{StaticResource LibraryButtonStyle}">
-            <Setter Property="Background" Value="{StaticResource DeleteBrush}"/>
-            <Setter Property="BorderBrush" Value="{StaticResource DeleteBrush}"/>
+            <Setter Property="Background" Value="{StaticResource CoralBrush}"/>
+            <Setter Property="BorderBrush" Value="{StaticResource CoralBrush}"/>
             <Setter Property="Foreground" Value="White"/>
             <Setter Property="Template">
                 <Setter.Value>
@@ -286,8 +292,8 @@
                         </Border>
                         <ControlTemplate.Triggers>
                             <Trigger Property="IsMouseOver" Value="True">
-                                <Setter TargetName="Border" Property="Background" Value="{StaticResource DeleteHoverBrush}"/>
-                                <Setter TargetName="Border" Property="BorderBrush" Value="{StaticResource DeleteHoverBrush}"/>
+                                <Setter TargetName="Border" Property="Background" Value="{StaticResource CoralHoverBrush}"/>
+                                <Setter TargetName="Border" Property="BorderBrush" Value="{StaticResource CoralHoverBrush}"/>
                             </Trigger>
                         </ControlTemplate.Triggers>
                     </ControlTemplate>
@@ -329,12 +335,12 @@
                         </Border>
                         <ControlTemplate.Triggers>
                             <Trigger Property="IsSelected" Value="True">
-                                <Setter TargetName="TabBorder" Property="Background" Value="{StaticResource VeryLightPurpleBrush}"/>
-                                <Setter TargetName="TabBorder" Property="BorderBrush" Value="{StaticResource PurpleBrush}"/>
+                                <Setter TargetName="TabBorder" Property="Background" Value="{StaticResource PaleAmberBrush}"/>
+                                <Setter TargetName="TabBorder" Property="BorderBrush" Value="{StaticResource AmberBrush}"/>
                                 <Setter TargetName="TabBorder" Property="BorderThickness" Value="1,1,1,3"/>
                             </Trigger>
                             <Trigger Property="IsMouseOver" Value="True">
-                                <Setter TargetName="TabBorder" Property="Background" Value="{StaticResource CancelHoverBrush}"/>
+                                <Setter TargetName="TabBorder" Property="Background" Value="{StaticResource HoverCreamBrush}"/>
                             </Trigger>
                         </ControlTemplate.Triggers>
                     </ControlTemplate>
@@ -342,9 +348,9 @@
             </Setter>
             <Style.Triggers>
                 <Trigger Property="IsSelected" Value="True">
-                    <Setter Property="Background" Value="{StaticResource VeryLightPurpleBrush}"/>
-                    <Setter Property="BorderBrush" Value="{StaticResource PurpleBrush}"/>
-                    <Setter Property="Foreground" Value="{StaticResource PurpleBrush}"/>
+                    <Setter Property="Background" Value="{StaticResource PaleAmberBrush}"/>
+                    <Setter Property="BorderBrush" Value="{StaticResource AmberBrush}"/>
+                    <Setter Property="Foreground" Value="{StaticResource AmberBrush}"/>
                     <Setter Property="FontWeight" Value="SemiBold"/>
                 </Trigger>
             </Style.Triggers>
@@ -359,7 +365,7 @@
             <Setter Property="HorizontalGridLinesBrush" Value="{StaticResource GridLineBrush}"/>
             <Setter Property="VerticalGridLinesBrush" Value="{StaticResource GridLineBrush}"/>
             <Setter Property="RowBackground" Value="{StaticResource SurfaceBrush}"/>
-            <Setter Property="AlternatingRowBackground" Value="#F8FAF8"/>
+            <Setter Property="AlternatingRowBackground" Value="#FAF8F4"/>
             <Setter Property="HeadersVisibility" Value="Column"/>
             <Setter Property="RowHeight" Value="30"/>
         </Style>
@@ -416,17 +422,17 @@
                         </Border>
                         <ControlTemplate.Triggers>
                             <Trigger Property="SortDirection" Value="Ascending">
-                                <Setter TargetName="SortUpIcon" Property="Fill" Value="{StaticResource PurpleBrush}"/>
+                                <Setter TargetName="SortUpIcon" Property="Fill" Value="{StaticResource AmberBrush}"/>
                                 <Setter TargetName="SortUpIcon" Property="Opacity" Value="1"/>
                                 <Setter TargetName="SortDownIcon" Property="Opacity" Value="0.22"/>
                             </Trigger>
                             <Trigger Property="SortDirection" Value="Descending">
-                                <Setter TargetName="SortDownIcon" Property="Fill" Value="{StaticResource PurpleBrush}"/>
+                                <Setter TargetName="SortDownIcon" Property="Fill" Value="{StaticResource AmberBrush}"/>
                                 <Setter TargetName="SortDownIcon" Property="Opacity" Value="1"/>
                                 <Setter TargetName="SortUpIcon" Property="Opacity" Value="0.22"/>
                             </Trigger>
                             <Trigger Property="IsMouseOver" Value="True">
-                                <Setter TargetName="HeaderBorder" Property="Background" Value="{StaticResource VeryLightGreenBrush}"/>
+                                <Setter TargetName="HeaderBorder" Property="Background" Value="{StaticResource SoftSageBrush}"/>
                                 <Setter TargetName="SortUpIcon" Property="Opacity" Value="0.85"/>
                                 <Setter TargetName="SortDownIcon" Property="Opacity" Value="0.85"/>
                             </Trigger>
@@ -461,11 +467,11 @@
             <Style.Triggers>
                 <Trigger Property="IsSelected" Value="True">
                     <Setter Property="Background" Value="{StaticResource GridSelectedBrush}"/>
-                    <Setter Property="BorderBrush" Value="{StaticResource VeryLightPurpleBrush}"/>
+                    <Setter Property="BorderBrush" Value="{StaticResource PaleAmberBrush}"/>
                     <Setter Property="Foreground" Value="{StaticResource TextBrush}"/>
                 </Trigger>
                 <Trigger Property="IsKeyboardFocusWithin" Value="True">
-                    <Setter Property="BorderBrush" Value="{StaticResource LightPurpleBrush}"/>
+                    <Setter Property="BorderBrush" Value="{StaticResource SoftAmberBrush}"/>
                 </Trigger>
             </Style.Triggers>
         </Style>
@@ -483,20 +489,20 @@
         </Style>
 
         <Style x:Key="VipBadgeStyle" TargetType="Border">
-            <Setter Property="Background" Value="{StaticResource PurpleBrush}"/>
+            <Setter Property="Background" Value="{StaticResource AmberBrush}"/>
             <Setter Property="CornerRadius" Value="6"/>
             <Setter Property="Padding" Value="6,1"/>
         </Style>
 
         <Style x:Key="RegularBadgeStyle" TargetType="Border">
-            <Setter Property="Background" Value="{StaticResource VeryLightGreenBrush}"/>
+            <Setter Property="Background" Value="{StaticResource SoftSageBrush}"/>
             <Setter Property="CornerRadius" Value="6"/>
             <Setter Property="Padding" Value="6,1"/>
         </Style>
 
         <Style x:Key="DeleteDialogBorderStyle" TargetType="Border">
             <Setter Property="Background" Value="{StaticResource SurfaceBrush}"/>
-            <Setter Property="BorderBrush" Value="{StaticResource DeleteBrush}"/>
+            <Setter Property="BorderBrush" Value="{StaticResource CoralBrush}"/>
             <Setter Property="BorderThickness" Value="1"/>
             <Setter Property="CornerRadius" Value="8"/>
             <Setter Property="Padding" Value="18"/>
