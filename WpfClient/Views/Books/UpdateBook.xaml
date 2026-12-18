@@ -35,56 +35,56 @@
                    VerticalAlignment="Center"
                    Margin="0,5"
                    FontWeight="SemiBold"
-                   Foreground="{StaticResource PurpleBrush}"
+                   Foreground="{StaticResource AmberBrush}"
                    Text="{loc:Loc Books_ISBN_Required}"/>
 
         <TextBlock Grid.Row="1" Grid.Column="0"
                    VerticalAlignment="Center"
                    Margin="0,5"
                    FontWeight="SemiBold"
-                   Foreground="{StaticResource PurpleBrush}"
+                   Foreground="{StaticResource AmberBrush}"
                    Text="{loc:Loc Books_Title_Required}"/>
 
         <TextBlock Grid.Row="2" Grid.Column="0"
                    VerticalAlignment="Center"
                    Margin="0,5"
                    FontWeight="SemiBold"
-                   Foreground="{StaticResource PurpleBrush}"
+                   Foreground="{StaticResource AmberBrush}"
                    Text="{loc:Loc Books_Genre_Required}"/>
 
         <TextBlock Grid.Row="3" Grid.Column="0"
                    VerticalAlignment="Center"
                    Margin="0,5"
                    FontWeight="SemiBold"
-                   Foreground="{StaticResource PurpleBrush}"
+                   Foreground="{StaticResource AmberBrush}"
                    Text="{loc:Loc Books_Year_Required}"/>
 
         <TextBlock Grid.Row="4" Grid.Column="0"
                    VerticalAlignment="Center"
                    Margin="0,5"
                    FontWeight="SemiBold"
-                   Foreground="{StaticResource PurpleBrush}"
+                   Foreground="{StaticResource AmberBrush}"
                    Text="{loc:Loc Books_Price_Required}"/>
 
         <TextBlock Grid.Row="5" Grid.Column="0"
                    VerticalAlignment="Center"
                    Margin="0,5"
                    FontWeight="SemiBold"
-                   Foreground="{StaticResource PurpleBrush}"
+                   Foreground="{StaticResource AmberBrush}"
                    Text="{loc:Loc Books_PageNumber_Required}"/>
 
         <TextBlock Grid.Row="6" Grid.Column="0"
                    VerticalAlignment="Center"
                    Margin="0,5"
                    FontWeight="SemiBold"
-                   Foreground="{StaticResource PurpleBrush}"
+                   Foreground="{StaticResource AmberBrush}"
                    Text="{loc:Loc Books_Publisher_Required}"/>
 
         <TextBlock Grid.Row="7" Grid.Column="0"
                    VerticalAlignment="Center"
                    Margin="0,5"
                    FontWeight="SemiBold"
-                   Foreground="{StaticResource PurpleBrush}"
+                   Foreground="{StaticResource AmberBrush}"
                    Text="{loc:Loc Books_Authors_Required}"/>
 
         <TextBox Grid.Row="0" Grid.Column="1" Margin="0,5" x:Name="ISBNTextBox"/>
