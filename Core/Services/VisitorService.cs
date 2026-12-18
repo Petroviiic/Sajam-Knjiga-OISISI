@@ -285,6 +285,66 @@ namespace Core.Services
                 .ToList();
         }
 
+        // ================= PURCHASE LOGIC =================
+        public bool AddPurchase(int visitorId, int bookId, int rating, string comment, DateTime purchaseDate)
+        {
+            if (!visitorDAO.VisitorExists(visitorId))
+                return false;
 
+            if (!bookDAO.BookExists(bookId))
+                return false;
+
+            var purchase = new Purchase
+            {
+                VisitorId = visitorId,
+                BookId = bookId,
+                Rating = rating,
+                Comment = comment,
+                PurchaseDate = purchaseDate
+            };
+
+            purchaseDAO.Add(purchase);
+            RecalculateAverageAndStatus(visitorId);
+
+            return true;
+        }
+
+        // Ponistavanje kupovine 8.14 - knjiga se prebacuje na listu zelja
+        public bool CancelPurchase(int purchaseId, int visitorId)
+        {
+            Purchase? purchase = purchaseDAO.GetById(purchaseId);
+            if (purchase == null) return false;
+
+            int bookId = purchase.BookId;
+
+            purchaseDAO.Remove(purchaseId);
+            RecalculateAverageAndStatus(visitorId);
+
+            // Prebaci na listu zelja
+            wishlistDAO.AddBookToWishlist(visitorId, bookId);
+
+            return true;
+        }
+
+
+        private void RecalculateAverageAndStatus(int visitorId)
+        {
+            var purchases = purchaseDAO.GetByVisitor(visitorId);
+
+            double avg = purchases.Count == 0
+                ? 0
+                : purchases.Average(p => p.Rating);
+
+            Visitor? visitor = visitorDAO.GetById(visitorId);
+            if (visitor == null) return;
+
+            visitor.AverageRating = avg;
+
+            visitor.Status = (purchases.Count >= 3 && avg >= 4.5)
+                ? VisitorStatus.VIP
+                : VisitorStatus.Regular;
+
+            visitorDAO.Update(visitor);
+        }
     }
 }
