@@ -7,7 +7,7 @@ namespace WpfClient.Localization
     /// <summary>
     /// Markup extension koji omogucava kraci zapis u XAML-u:
     ///   Text="{loc:Loc AddAuthor_FirstNameLabel}"
-    /// umesto dugackog Binding sintaksa.
+    /// umesto dugackog Binding sintaksa. 
     /// </summary>
     public class LocExtension : MarkupExtension
     {
