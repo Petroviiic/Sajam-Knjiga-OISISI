@@ -52,7 +52,7 @@ namespace Core.DAO
         //knjige autora
         public List<AuthorBookRelation> GetByAuthorId(int authorId)
         {
-            return authorBookRelation.Where(r => r.AuthorId == authorId).ToList();
+            return authorBookRelation.Where(r => r.AuthorId == authorId).ToList(); 
         }
 
         public List<AuthorBookRelation> GetByBookId(int bookId)

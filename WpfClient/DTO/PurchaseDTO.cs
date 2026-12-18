@@ -15,7 +15,7 @@ namespace WpfClient.DTO
         public string Title { get; set; }
         public double Price { get; set; }
         public DateTime PurchaseDate { get; set; }
-        public int Rating { get; set; }
+        public int Rating { get; set; } 
         public string Comment { get; set; }
 
         public PurchaseDTO(Purchase p, BookService bookService)

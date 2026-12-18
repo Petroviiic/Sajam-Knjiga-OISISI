@@ -10,7 +10,7 @@ namespace Core.Services
 {
     public class WishlistService
     {
-        private WishlistDAO wishlistDAO;
+        private WishlistDAO wishlistDAO; 
         private VisitorDAO visitorDAO;
         private PurchaseDAO purchaseDAO;
         private BookDAO bookDAO;
@@ -50,11 +50,11 @@ namespace Core.Services
         // ================= READ =================
         public List<Wishlist> GetAll()
         {
-            return wishlistDAO.GetAll();
+            return wishlistDAO.GetAll(); 
         }
 
         // 8.15 - lista zelja jednog posetioca
-        public List<Wishlist> GetByVisitorId(int visitorId)
+        public List<Wishlist> GetByVisitorId(int visitorId) 
         {
             return wishlistDAO.GetByVisitorId(visitorId);
         }
@@ -66,7 +66,7 @@ namespace Core.Services
         }
 
         // 8.16: knjige koje visitor MOZE dodati na listu zelja
-        // (nije vec kupio i nije vec na listi zelja)
+        // (nije vec kupio i nije vec na listi zelja)  
         public List<Book> GetAvailableBooksForWishlist(int visitorId)
         {
             // ID-evi vec kupljenih knjiga

@@ -13,7 +13,7 @@ namespace WpfClient.DTO
         public double Price { get; set; }
         public int YearPublished { get; set; }
         public string Genre { get; set; }
-        // Korisno za UpdateBook i ostale dijaloge
+        //korisno za UpdateBook i ostale dijaloge
         public int PageNumber { get; set; }
         public int PublisherId { get; set; }
         public  BookDTO(Book book)

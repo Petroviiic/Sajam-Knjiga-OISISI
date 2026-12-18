@@ -9,7 +9,7 @@ namespace WpfClient.DTO
         public string Name { get; set; }
         public int ChiefEditorId { get; set; }
         public string AuthorIds { get; set; }
-        public string PublishedBookIds { get; set; }
+        public string PublishedBookIds { get; set; } 
 
         public PublisherDTO(Publisher publisher)
         {

@@ -12,7 +12,7 @@ namespace Core.DAO
     public class BookDAO : IBookDAO
     {
         //static moraju biti jer ce i bookservice a i relationservice (npr book autor ili nesto drugo) 
-        //morati koristiti iste instance storagea
+        //morati koristiti iste instance storage-a
         private static readonly Storage<Book> storage = new Storage<Book>(FileConstants.BooksFile);
         private static readonly List<Book> books = storage.Load();
 

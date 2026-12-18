@@ -12,7 +12,7 @@ namespace WpfClient.DTO
         public string FirstName { get; set; }
         public string LastName { get; set; }
         public string Address { get; set; }
-        public int MembershipYear { get; set; }
+        public int MembershipYear { get; set; } 
         public string Status { get; set; }
         public double AverageRating { get; set; }
 
@@ -25,7 +25,7 @@ namespace WpfClient.DTO
             Address = visitor.Address?.ToString() ?? "";
             MembershipYear = visitor.MembershipYear;
             Status = visitor.Status.ToString();
-            AverageRating = visitor.AverageRating;
+            AverageRating = visitor.AverageRating;  
         }
 
     }
