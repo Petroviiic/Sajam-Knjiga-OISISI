@@ -66,7 +66,7 @@ namespace Core.Services
         }
 
         // 8.16: knjige koje visitor MOZE dodati na listu zelja
-        // (nije vec kupio i nije vec na listi zelja) 
+        // (nije vec kupio i nije vec na listi zelja)  
         public List<Book> GetAvailableBooksForWishlist(int visitorId)
         {
             // ID-evi vec kupljenih knjiga
