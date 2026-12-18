@@ -25,7 +25,7 @@ namespace WpfClient.DTO
             Address = visitor.Address?.ToString() ?? "";
             MembershipYear = visitor.MembershipYear;
             Status = visitor.Status.ToString();
-            AverageRating = visitor.AverageRating;  
+            AverageRating = visitor.AverageRating;   
         }
 
     }
