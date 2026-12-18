@@ -18,7 +18,7 @@ namespace Core.Models
         public string LastName { get; set; } = string.Empty;
         public DateTime DateOfBirth { get; set; }
 
-        // Adresa se ne serijalizuje direktno, već se koristi AddressId u podklasama
+        //Adresa se ne serijalizuje direktno, vec se koristi AddressId u podklasama
         public Address? Address { get; set; }
         public string Phone { get; set; } = string.Empty;
         public string Email { get; set; } = string.Empty;

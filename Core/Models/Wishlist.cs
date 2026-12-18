@@ -29,7 +29,7 @@ namespace Core.Models
 
         public void FromCSV(string[] values)
         {
-            VisitorId = int.Parse(values[0]);
+            VisitorId = int.Parse(values[0]); 
             BookId = int.Parse(values[1]);
         }
 

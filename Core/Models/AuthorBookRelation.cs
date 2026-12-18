@@ -15,7 +15,7 @@ namespace Core.Models
 
         public AuthorBookRelation()
         {
-            AuthorId = -1;
+            AuthorId = -1; 
             BookId = -1;
         }
 

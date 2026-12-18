@@ -17,7 +17,7 @@ namespace Core.Models
         // za serijalizaciju - foreign key
         public int ChiefEditorId { get; set; }
         public List<int> AuthorIds { get; set; } = new();
-        public List<int> PublishedBookIds { get; set; } = new();
+        public List<int> PublishedBookIds { get; set; } = new(); 
 
         public Publisher() { }
 

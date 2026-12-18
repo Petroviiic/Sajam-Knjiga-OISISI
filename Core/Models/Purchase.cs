@@ -16,7 +16,7 @@ namespace Core.Models
         public int VisitorId { get; set; }
         public int BookId { get; set; }
 
-        public DateTime PurchaseDate { get; set; }
+        public DateTime PurchaseDate { get; set; } 
         private int _rating;
         public int Rating
         {

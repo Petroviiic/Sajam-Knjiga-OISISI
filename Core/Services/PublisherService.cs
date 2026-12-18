@@ -11,7 +11,7 @@ namespace Core.Services
 {
     public class PublisherService
     {
-        private readonly PublisherDAO publisherDAO;
+        private readonly PublisherDAO publisherDAO; 
         private readonly BookDAO bookDAO;
         private readonly AuthorDAO authorDAO;
 

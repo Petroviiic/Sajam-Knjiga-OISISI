@@ -22,7 +22,7 @@ namespace Core.Models
             {
                 if (string.IsNullOrWhiteSpace(value)) return;
 
-                var parts = value.Split(',');
+                var parts = value.Split(','); 
                 if (parts.Length >= 2)
                 {
                     var streetParts = parts[0].Trim().Split(' ');
