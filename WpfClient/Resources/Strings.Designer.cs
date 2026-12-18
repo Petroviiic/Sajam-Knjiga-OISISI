@@ -67,6 +67,11 @@ namespace WpfClient.Resources {
         ///knjigama, izdavačima, kupovinama i listama želja.
         ///
         ///Verzija: 1.0
+        ///
+        ///Projekat radili:
+        ///
+        ///Drazen Petrovic RA54-2024
+        ///Lana Kuzminac RA106-2024
         ///.
         /// </summary>
         public static string About_Text {
