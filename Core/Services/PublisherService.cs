@@ -125,7 +125,7 @@ namespace Core.Services
                 .Cast<Author>()
                 .ToList(); 
         }
-
+         
 
         //#postavljanje_sefa_izdavaca  Chief Editor 8.26 
         public bool SetChiefEditor(int publisherId, int authorId)
