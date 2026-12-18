@@ -18,7 +18,7 @@ namespace WpfClient.Localization
 
         public static LocalizationManager Instance => _instance.Value;
 
-        public event PropertyChangedEventHandler? PropertyChanged;
+        public event PropertyChangedEventHandler? PropertyChanged; 
 
         private LocalizationManager()
         {
