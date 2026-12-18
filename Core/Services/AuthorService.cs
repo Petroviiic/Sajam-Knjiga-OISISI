@@ -194,5 +194,35 @@ namespace Core.Services
             if (author.Address == null && addressDAO.GetById(author.AddressId) == null)
                 throw new Exception($"Adresa sa ID-jem {author.AddressId} ne postoji.");
         }
+
+
+
+        public List<Author> GetAuthorsForPublisher(int publisherId)
+        {
+            Publisher? publisher = publisherDAO.GetById(publisherId);
+
+            if (publisher == null)
+                return new List<Author>();
+
+            var authorIds = new HashSet<int>();
+
+            foreach (int bookId in publisher.PublishedBookIds)
+            {
+                var relations = authorBookRelationDAO.GetByBookId(bookId);
+
+                foreach (var relation in relations)
+                    authorIds.Add(relation.AuthorId);
+            }
+
+            var authors = authorIds
+                .Select(id => authorDAO.GetById(id))
+                .Where(a => a != null)
+                .Cast<Author>()
+                .ToList();
+
+            LoadAllRelations(authors);
+
+            return authors;
+        }
     }
 }
