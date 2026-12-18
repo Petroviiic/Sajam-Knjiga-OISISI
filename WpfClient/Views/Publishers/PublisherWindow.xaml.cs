@@ -277,5 +277,21 @@ namespace WpfClient.Views.Publishers
 
             window.ShowDialog();
         }
+
+        private void ShowBooks_Click(object sender, RoutedEventArgs e)
+        {
+            if (PublishersGrid.SelectedItem is not PublisherRow publisher)
+            {
+                MessageBox.Show(LocalizationManager.Instance["Select_Publisher"]);
+                return;
+            }
+
+            var window = new PublisherBooksWindow(publisher.Id)
+            {
+                Owner = this
+            };
+
+            window.ShowDialog();
+        }
     }
 }

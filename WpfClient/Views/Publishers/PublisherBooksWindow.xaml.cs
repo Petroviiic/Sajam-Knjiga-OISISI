@@ -15,37 +15,26 @@ using WpfClient.DTO;
 namespace WpfClient.Views.Publishers
 {
     /// <summary>
-    /// Interaction logic for PublisherAuthorsWindow.xaml
+    /// Interaction logic for PublisherBooksWindow.xaml
     /// </summary>
-    public partial class PublisherAuthorsWindow : Window
+    public partial class PublisherBooksWindow : Window
     {
-        private readonly AuthorService authorService;
+        private readonly PublisherService publisherService;
 
-        private readonly List<AuthorDTO> rows;
+        private readonly List<BookDTO> rows;
 
-        public PublisherAuthorsWindow(int publisherId)
+        public PublisherBooksWindow(int publisherId)
         {
             InitializeComponent();
 
-            authorService = new AuthorService();
+            publisherService = new PublisherService();
 
-            rows = authorService
-                .GetAuthorsForPublisher(publisherId)
-                .Select(a => new AuthorDTO(a))
+            rows = publisherService
+                .GetBooksForPublisher(publisherId)
+                .Select(book => new BookDTO(book))
                 .ToList();
 
-            AuthorsGrid.ItemsSource = rows;
-        }
-
-        private void Search_Click(object sender, RoutedEventArgs e)
-        {
-            string q = SearchBox.Text.ToLower();
-
-            AuthorsGrid.ItemsSource = rows.Where(a =>
-                a.FirstName.ToLower().Contains(q) ||
-                a.LastName.ToLower().Contains(q) ||
-                a.Email.ToLower().Contains(q) ||
-                a.Address.ToLower().Contains(q) );
+            BooksGrid.ItemsSource = rows;
         }
     }
 }
