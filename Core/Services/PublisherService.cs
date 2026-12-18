@@ -123,7 +123,7 @@ namespace Core.Services
                 .Select(id => authorDAO.GetById(id))
                 .Where(a => a != null)
                 .Cast<Author>()
-                .ToList();
+                .ToList(); 
         }
 
 
